@@ -1,9 +1,9 @@
 ---
 title: "The Hidden Details of Sydney Sweeney's De Beers Jewelry at the Met Gala..."
-description: "The Story Behind the Solitaire Ring; Diamond Studs and Vivid Yellow Pear-Shaped Earrings; Why De Beers Enchants Us; Your Turn to Shine; More ..."
+description: "The Story Behind the Solitaire Ring; Diamond Studs and Vivid Yellow Pear-Shaped Earrings; Why De Beers Enchants Us; Your Turn to Shine"
 url: "https://jewelry.allwomenstalk.com/sydney-sweeney-de-beers-jewelry-met-gala/"
 category: "jewelry"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # The Hidden Details of Sydney Sweeney's De Beers Jewelry at the Met Gala...

@@ -1,9 +1,9 @@
 ---
 title: "What Makes the Cœur Entrelacé a Must-See This Season"
-description: "The Timeless Elegance of the Cœur Entrelacé; The Vibrancy of the Tresse Bracelet; More ..."
+description: "The Timeless Elegance of the Cœur Entrelacé; The Vibrancy of the Tresse Bracelet"
 url: "https://jewelry.allwomenstalk.com/poiray-spring-jewelry-collection/"
 category: "jewelry"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # What Makes the Cœur Entrelacé a Must\-See This Season

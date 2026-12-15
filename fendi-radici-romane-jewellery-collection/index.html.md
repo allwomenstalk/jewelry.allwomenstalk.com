@@ -1,9 +1,9 @@
 ---
 title: "How Fendi Transforms Roman History into Stunning High Jewellery"
-description: "Les Cinq Doigts d’une Main: A Sketch Comes to Life; Nature’s Symphony: The Nemus Parure; More ..."
+description: "Les Cinq Doigts d’une Main: A Sketch Comes to Life; Nature’s Symphony: The Nemus Parure"
 url: "https://jewelry.allwomenstalk.com/fendi-radici-romane-jewellery-collection/"
 category: "jewelry"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # How Fendi Transforms Roman History into Stunning High Jewellery

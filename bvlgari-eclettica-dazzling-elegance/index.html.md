@@ -1,9 +1,9 @@
 ---
 title: "Eclettica's Dazzling Debut at a Hidden Gem..."
-description: "The Art of Elegance: Highlights from Eclettica; A Symphony of Color and Light; The Enigmatic Venue: Villa Arconati; Iconic Moments of the Night; More ..."
+description: "The Art of Elegance: Highlights from Eclettica; A Symphony of Color and Light; The Enigmatic Venue: Villa Arconati; Iconic Moments of the Night"
 url: "https://jewelry.allwomenstalk.com/bvlgari-eclettica-dazzling-elegance/"
 category: "jewelry"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # Eclettica's Dazzling Debut at a Hidden Gem...

@@ -1,9 +1,9 @@
 ---
 title: "The Timeless Elegance of Elsa Peretti's Bone Cuffs"
-description: "A Distinctive Design; Captivating Performances; The Legacy of Elsa Peretti; More ..."
+description: "A Distinctive Design; Captivating Performances; The Legacy of Elsa Peretti"
 url: "https://jewelry.allwomenstalk.com/elsa-peretti-bone-cuffs-timeless-elegance/"
 category: "jewelry"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # The Timeless Elegance of Elsa Peretti's Bone Cuffs

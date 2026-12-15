@@ -1,9 +1,9 @@
 ---
 title: "Glamour in the Spotlight: Mikey Madison's Academy Awards Preparation"
-description: "The Perfect Jewelry Selection; Attending in Style; More ..."
+description: "The Perfect Jewelry Selection; Attending in Style"
 url: "https://jewelry.allwomenstalk.com/mikey-madison-academy-awards-tiffany-jewelry-glamour/"
 category: "jewelry"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # Glamour in the Spotlight: Mikey Madison's Academy Awards Preparation

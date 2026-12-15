@@ -1,9 +1,9 @@
 ---
 title: "The Story Behind Tiffany & Co.'s Paradise Bird..."
-description: "The Enchanting Australian Boulder Opal; The Symphony of Gemstones; Craftsmanship Beyond Compare; A Nod to Jean Schlumberger; Reflecting on Sources of Inspiration; More ..."
+description: "The Enchanting Australian Boulder Opal; The Symphony of Gemstones; Craftsmanship Beyond Compare; A Nod to Jean Schlumberger"
 url: "https://jewelry.allwomenstalk.com/a-mesmerizing-flight-with-tiffany-paradise-bird/"
 category: "jewelry"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # The Story Behind Tiffany & Co.'s Paradise Bird...

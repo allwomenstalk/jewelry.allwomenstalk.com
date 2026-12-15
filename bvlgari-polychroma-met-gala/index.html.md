@@ -1,9 +1,9 @@
 ---
 title: "When Bvlgari's Polychroma Stole the Spotlight at the Met Gala..."
-description: "The Visual Symphony of Polychroma; Embodying the Bold Spirit; The Mastery of Bvlgari’s Craftsmanship; A Night to Remember; More ..."
+description: "The Visual Symphony of Polychroma; Embodying the Bold Spirit; The Mastery of Bvlgari’s Craftsmanship; A Night to Remember"
 url: "https://jewelry.allwomenstalk.com/bvlgari-polychroma-met-gala/"
 category: "jewelry"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # When Bvlgari's Polychroma Stole the Spotlight at the Met Gala...
