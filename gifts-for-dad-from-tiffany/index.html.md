@@ -1,5 +1,5 @@
 ---
-title: "10 Wow-Worthy Gifts for Dad ‍‍ from Tiffany ..."
+title: "10 Wow-Worthy Gifts for Dad from Tiffany ..."
 description: "Diamond Point Fountain Pen; Diamond Point Money Clip; Atlas Watch; Cuff Links; Diamond Point Tie"
 url: "https://jewelry.allwomenstalk.com/gifts-for-dad-from-tiffany/"
 category: "jewelry"
