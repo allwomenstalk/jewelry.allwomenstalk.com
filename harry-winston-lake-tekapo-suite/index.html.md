@@ -3,7 +3,7 @@ title: "When Nature Inspires: Inside Harry Winston's Lake Tekapo Suite"
 description: "From the lakeshore to the jewelry; Why the stones work together; Another side of Harry Winston’s color palette"
 url: "https://jewelry.allwomenstalk.com/harry-winston-lake-tekapo-suite/"
 category: "jewelry"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # When Nature Inspires: Inside Harry Winston's Lake Tekapo Suite

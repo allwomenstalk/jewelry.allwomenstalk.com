@@ -3,7 +3,7 @@ title: "The Magic of Inlay: Why Boghossian's Creations Captivate..."
 description: "The Elegance of Baguette Diamonds; A Symphony of Colors: Yellow Beryl and Pink Tourmaline; Emotion in Every Shade; A Legacy of Precision: The Art of Inlay"
 url: "https://jewelry.allwomenstalk.com/art-of-emotion-boghossian/"
 category: "jewelry"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # The Magic of Inlay: Why Boghossian's Creations Captivate...
