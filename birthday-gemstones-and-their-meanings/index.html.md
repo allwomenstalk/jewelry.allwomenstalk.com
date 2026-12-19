@@ -1,12 +1,12 @@
 ---
-title: "12 Birthday Gemstones and Their Meanings ..."
-description: "Garnet; Amethyst; Aquamarine; Diamond; Emerald"
+title: "12 Birthday Gemstones and Their Meanings"
+description: "If you are interested in learning about birthday gemstones and their meanings, there is a wealth of information."
 url: "https://jewelry.allwomenstalk.com/birthday-gemstones-and-their-meanings/"
 category: "jewelry"
-last_updated: "2026-12-17"
+last_updated: "2022-07-28"
 ---
 
-# 12 Birthday Gemstones and Their Meanings ...
+# 12 Birthday Gemstones and Their Meanings
 
 If you are interested in learning about birthday gemstones and their meanings, there is a wealth of information. Birthstones have been around since ancient times; however, the modern birthstone list was put together in 1912. The American National Association of Jewelers standardized birthstones in 1912, and updated the list in 2002 by adding Tanzanite as a December birthstone. Traditionally, people wore their birthstones to bring good luck, but there is much more to know about birthday gemstones and their meanings.
 
@@ -16,11 +16,15 @@ If you are interested in learning about birthday gemstones and their meanings, t
 
 I must admit to being partial to garnets, since they are my birthstone. Garnets are January’s gemstone, and they are said to be a talisman of protection, ensure success, and possess curative powers. Garnets are typically a deep red or rich purple color, but they come in a variety of colors. The qualities associated with garnets are purity, truth, faithfulness, and friendship. They are also supposed to be healing for problems with the lungs and heart. While I am not sure if garnets possess all these powers, learning about birthday gemstones and their meanings is fascinating.
 
+Explore our [January garnet guide](https://jewelry.allwomenstalk.com/january-birthstone-garnet/) for its full color range, history and jewelry care.
+
 ## 2. Amethyst
 
 ![Amethyst](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/2013/12/29200522_1927_300x300.jpg)
 
 February’s gemstone is the beautiful amethyst. Amethysts range from light purple to dark purple in color, which is the color of royalty. They are associated with stability, peace, balance, courage, inner strength, sincerity, and a calm disposition. If you are wondering about their healing properties, amethysts are help with headaches, insomnia, arthritis, and pain. Interestingly, they are also considered to be a wonderful gemstone for healing addictions.
+
+Read our [February amethyst guide](https://jewelry.allwomenstalk.com/february-birthstone-amethyst/) for buying and care advice.
 
 ## 3. Aquamarine
 
@@ -88,18 +92,18 @@ Each of these birthstones has special properties that date back to ancient times
 
 ## Related Posts
 
-- [what's written in the stars](https://lifestyle.allwomenstalk.com/whats-written-in-the-stars-for-you-today/)
-- [pros and cons of virgos](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-virgo/)
-- [aquarius pick up lines](https://inspiration.allwomenstalk.com/things-to-love-about-being-an-aquarius/)
-- [questions to ask a gemini](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-gemini/)
-- [traits of cancerian man](https://love.allwomenstalk.com/best-things-about-dating-a-cancerian-man/)
-- [are libras introverts or extroverts](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-libra/)
-- [sagittarius woman traits and characteristics](https://inspiration.allwomenstalk.com/best-traits-of-a-sagittarius-woman/)
 - [superstitious symbols](https://funny.allwomenstalk.com/symbols-and-superstitions-about-luck/)
 - [how to treat an aries woman](https://love.allwomenstalk.com/zodiac-signs-and-their-compatibility-with-an-aries-woman/)
 - [best things about sagittarius](https://love.allwomenstalk.com/great-things-about-dating-a-sagittarius/)
-- [7 Beautiful Sapphire Engagement Rings ...](https://jewelry.allwomenstalk.com/7-beautiful-sapphire-engagement-rings/)
-- [8 Skull Detailed Jewellery ...](https://jewelry.allwomenstalk.com/skull-detailed-jewellery/)
+- [what's written in the stars](https://lifestyle.allwomenstalk.com/whats-written-in-the-stars-for-you-today/)
+- [pros and cons of virgos](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-virgo/)
+- [traits of cancerian man](https://love.allwomenstalk.com/best-things-about-dating-a-cancerian-man/)
+- [sagittarius woman traits and characteristics](https://inspiration.allwomenstalk.com/best-traits-of-a-sagittarius-woman/)
+- [are libras introverts or extroverts](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-libra/)
+- [aquarius pick up lines](https://inspiration.allwomenstalk.com/things-to-love-about-being-an-aquarius/)
+- [questions to ask a gemini](https://inspiration.allwomenstalk.com/things-to-love-about-being-a-gemini/)
+- [7 Beautiful Sapphire Engagement Rings](https://jewelry.allwomenstalk.com/7-beautiful-sapphire-engagement-rings/)
+- [8 Skull Detailed Jewellery](https://jewelry.allwomenstalk.com/skull-detailed-jewellery/)
 
 ## Site Information
 
