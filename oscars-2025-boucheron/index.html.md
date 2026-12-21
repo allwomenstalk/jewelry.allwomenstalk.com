@@ -3,7 +3,7 @@ title: "This Breathtaking Look from Felicity Jones Had Everyone Talking ..."
 description: "The Oscars are a time of glitz and glamour, where the stars align to celebrate not just the films but the stunning looks that grace the red carpet. This year…"
 url: "https://jewelry.allwomenstalk.com/oscars-2025-boucheron/"
 category: "jewelry"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # This Breathtaking Look from Felicity Jones Had Everyone Talking ...

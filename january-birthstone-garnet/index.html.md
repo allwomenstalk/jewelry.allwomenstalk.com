@@ -3,7 +3,7 @@ title: "January Birthstone: Garnet Colors, Meaning and How to Care for It"
 description: "Garnet is January’s birthstone, and its famously rich red is only the beginning. If you were born in the first month of the year, you can just as legitimately"
 url: "https://jewelry.allwomenstalk.com/january-birthstone-garnet/"
 category: "jewelry"
-last_updated: "2026-12-19"
+last_updated: "2026-12-21"
 ---
 
 # January Birthstone: Garnet Colors, Meaning and How to Care for It

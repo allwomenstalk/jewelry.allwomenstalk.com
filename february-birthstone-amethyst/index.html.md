@@ -3,7 +3,7 @@ title: "February Birthstone: Amethyst Meaning, Color, Buying and Care"
 description: "Amethyst is February’s birthstone. It is the purple variety of quartz, with colors that range from pale lavender to the rich violet that once made it a favori"
 url: "https://jewelry.allwomenstalk.com/february-birthstone-amethyst/"
 category: "jewelry"
-last_updated: "2026-12-19"
+last_updated: "2026-12-21"
 ---
 
 # February Birthstone: Amethyst Meaning, Color, Buying and Care

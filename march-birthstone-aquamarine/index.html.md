@@ -3,7 +3,7 @@ title: "March Birthstones: Aquamarine and Bloodstone Colors, Meaning and Care"
 description: "March has two birthstones. Aquamarine evokes the translucent pale blues and greens of seawater, while bloodstone is usually an opaque dark green gem marked wi"
 url: "https://jewelry.allwomenstalk.com/march-birthstone-aquamarine/"
 category: "jewelry"
-last_updated: "2026-12-20"
+last_updated: "2026-12-21"
 ---
 
 # March Birthstones: Aquamarine and Bloodstone Colors, Meaning and Care
