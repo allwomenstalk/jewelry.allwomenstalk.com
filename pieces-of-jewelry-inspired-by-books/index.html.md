@@ -1,12 +1,12 @@
 ---
-title: "21 Pieces of Jewelry Inspired by Books ..."
-description: "Some Pig Necklace; The Little Prince Necklace; Book Eating Boy Necklace; Lord of the (Ear)rings; Hermione's Time Turner Necklace"
+title: "21 Pieces of Jewelry Inspired by Books"
+description: "Book lovers rejoice!"
 url: "https://jewelry.allwomenstalk.com/pieces-of-jewelry-inspired-by-books/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# 21 Pieces of Jewelry Inspired by Books ...
+# 21 Pieces of Jewelry Inspired by Books
 
 Book lovers rejoice! There's a range of jewelry that's as bling-y as it is bookworm-y, and I've gathered a few bits of my fave literary-inspired pretties for you, right here.
 
@@ -147,18 +147,18 @@ Let President Snow know whose side you're on.
 
 ## Related Posts
 
-- [ear cuffs meaning](https://jewelry.allwomenstalk.com/sexy-ear-cuffs-for-women-without-any-piercings/)
+- [pirate tattoos](https://beauty.allwomenstalk.com/majestic-mermaid-tattoos-meant-to-make-you-smile/)
+- [irish memorial tattoos](https://beauty.allwomenstalk.com/memorial-tattoos-for-anyone-youve-loved-and-lost/)
+- [statement necklace meaning](https://jewelry.allwomenstalk.com/statement-necklaces-to-add-umph-to-any-outfit/)
+- [statement necklaces for black dress](https://jewelry.allwomenstalk.com/statement-necklaces-thatll-add-sparkle-to-your-wardrobe/)
 - [cutest tree](https://jewelry.allwomenstalk.com/heres-the-cutest-holiday-tree-themed-jewelry-out-there/)
+- [paris riche stylo blinged and](https://jewelry.allwomenstalk.com/fab-bling-inspired-by-the-star-wars-franchise/)
+- [ear cuffs meaning](https://jewelry.allwomenstalk.com/sexy-ear-cuffs-for-women-without-any-piercings/)
 - [conch piercing starter jewelry](https://jewelry.allwomenstalk.com/unique-multiple-piercing-looks-youll-love/)
 - [bed bath and beyond jewelry organizer](https://jewelry.allwomenstalk.com/unique-jewelry-stands-to-keep-your-accessories-organized/)
-- [statement necklaces for black dress](https://jewelry.allwomenstalk.com/statement-necklaces-thatll-add-sparkle-to-your-wardrobe/)
-- [statement necklace meaning](https://jewelry.allwomenstalk.com/statement-necklaces-to-add-umph-to-any-outfit/)
 - [unique mother daughter tattoos](https://beauty.allwomenstalk.com/mother-daughter-tattoos-thatll-create-a-lifelong-bond/)
-- [irish memorial tattoos](https://beauty.allwomenstalk.com/memorial-tattoos-for-anyone-youve-loved-and-lost/)
-- [paris riche stylo blinged and](https://jewelry.allwomenstalk.com/fab-bling-inspired-by-the-star-wars-franchise/)
-- [pirate tattoos](https://beauty.allwomenstalk.com/majestic-mermaid-tattoos-meant-to-make-you-smile/)
-- [7 Beautiful Pieces of Jewelry by Wendy Mink ...](https://jewelry.allwomenstalk.com/7-beautiful-pieces-of-jewelry-by-wendy-mink/)
-- [8 Animal Inspired Pieces of Jewelry ...](https://jewelry.allwomenstalk.com/8-animal-inspired-pieces-of-jewelry/)
+- [7 Beautiful Pieces of Jewelry by Wendy Mink](https://jewelry.allwomenstalk.com/7-beautiful-pieces-of-jewelry-by-wendy-mink/)
+- [8 Animal Inspired Pieces of Jewelry](https://jewelry.allwomenstalk.com/8-animal-inspired-pieces-of-jewelry/)
 
 ## Site Information
 

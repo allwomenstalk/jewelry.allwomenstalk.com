@@ -1,12 +1,12 @@
 ---
-title: "8 Vintage-Inspired Pieces of Jewellery ..."
-description: "Topshop Deco Mixed Metal Torque Necklace; Modcloth Pearl Glam Necklace; House of Harlow 1960 Peacock Bangle; Topshop 1950s Style Stud Earrings"
+title: "8 Vintage-Inspired Pieces of Jewellery"
+description: "Vintage-Inspired Jewellery is just one way to work the vintage trend."
 url: "https://jewelry.allwomenstalk.com/vintage-inspired-pieces-of-jewellery/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 8 Vintage\-Inspired Pieces of Jewellery ...
+# 8 Vintage\-Inspired Pieces of Jewellery
 
 Vintage-Inspired Jewellery is just one way to work the vintage trend. ‘Vintage’ seems to be a buzz word at the moment, and it’s as prevalent as ever in the fashion industry. While we can’t all get our hands on true vintage pieces, vintage-inspired is the next best thing. From clothing to vintage-inspired jewellery, you’ll notice that a range of chain stores now carry vintage-inspired pieces. Take a look at the following pieces of vintage-inspired jewellery.
 
@@ -73,16 +73,16 @@ Vintage-inspired jewellery is the perfect way for giving your modern outfits a u
 
 - [8animal](https://jewelry.allwomenstalk.com/animal-inspired-rings/)
 - [betsey johnson jewelry wholesale](https://jewelry.allwomenstalk.com/colorful-betsey-johnson-earrings/)
-- [7 Sparkly Tiaras ...](https://jewelry.allwomenstalk.com/sparkly-tiaras/)
-- [paris smoky blinged and](https://jewelry.allwomenstalk.com/must-have-pieces-of-perspex-jewelry/)
-- [7 Darling Dog Collars ...](https://lifestyle.allwomenstalk.com/darling-dog-collars/)
+- [7 Sparkly Tiaras](https://jewelry.allwomenstalk.com/sparkly-tiaras/)
+- [7 Darling Dog Collars](https://lifestyle.allwomenstalk.com/darling-dog-collars/)
 - [over the top accessories](https://lifestyle.allwomenstalk.com/over-the-top-gold-accessories/)
 - [cute wine accessories](https://lifestyle.allwomenstalk.com/wonderful-wine-accessories/)
-- [7 Opulent Jewel-Encrusted Earrings ...](https://jewelry.allwomenstalk.com/opulent-jewel-encrusted-earrings/)
-- [elegant friendship bracelets](https://jewelry.allwomenstalk.com/stylish-friendship-bracelets/)
 - [skagen ceramic watch white](https://jewelry.allwomenstalk.com/fresh-white-watches/)
-- [8 Fabulously Glamorous Bridal Jewelry Sets ...](https://wedding.allwomenstalk.com/fabulously-glamorous-bridal-jewelry-sets/)
-- [8 Amazing Brooches by Tiffany ...](https://jewelry.allwomenstalk.com/8-amazing-brooches-by-tiffany/)
+- [elegant friendship bracelets](https://jewelry.allwomenstalk.com/stylish-friendship-bracelets/)
+- [paris smoky blinged and](https://jewelry.allwomenstalk.com/must-have-pieces-of-perspex-jewelry/)
+- [7 Opulent Jewel-Encrusted Earrings](https://jewelry.allwomenstalk.com/opulent-jewel-encrusted-earrings/)
+- [8 Fabulously Glamorous Bridal Jewelry Sets](https://wedding.allwomenstalk.com/fabulously-glamorous-bridal-jewelry-sets/)
+- [8 Amazing Brooches by Tiffany](https://jewelry.allwomenstalk.com/8-amazing-brooches-by-tiffany/)
 
 ## Site Information
 

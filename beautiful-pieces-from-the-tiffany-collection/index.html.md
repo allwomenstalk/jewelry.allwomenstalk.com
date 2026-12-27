@@ -1,12 +1,12 @@
 ---
-title: "7 Beautiful Pieces from the Tiffany 1837 Collection ..."
-description: "Tiffany 1837 Interlocking Circles Bangle; Tiffany 1837 Interlocking Circles Lariat; Tiffany 1837 Interlocking Circles Pendant; Tiffany 1837 Ring"
+title: "7 Beautiful Pieces from the Tiffany 1837 Collection"
+description: "Tiffany and Company was founded in New York City in 1837, and to celebrate that pivotal moment in fine jewelry history, today Tiffany offers the 1987…"
 url: "https://jewelry.allwomenstalk.com/beautiful-pieces-from-the-tiffany-collection/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Beautiful Pieces from the Tiffany 1837 Collection ...
+# 7 Beautiful Pieces from the Tiffany 1837 Collection
 
 Tiffany and Company was founded in New York City in 1837, and to celebrate that pivotal moment in fine jewelry history, today Tiffany offers the 1987 collection, all classic pieces that will stand the test of time. Here are 7 beautiful pieces from the Tiffany 1987 collection…
 
@@ -49,18 +49,18 @@ These are just a few of the dozens of gorgeous pieces in the Tiffany 1837 collec
 
 ## Related Posts
 
-- [8 Amazing Bangles ...](https://jewelry.allwomenstalk.com/8-amazing-bangles/)
-- [8 Cute Rings for Spring ...](https://jewelry.allwomenstalk.com/8-cute-rings-for-spring/)
-- [paloma graffiti](https://jewelry.allwomenstalk.com/7-pretty-pieces-from-the-paloma-picasso-graffiti-collection/)
-- [loveajewelry](https://jewelry.allwomenstalk.com/8-ways-to-store-your-jewellery/)
-- [tiffany gehry necklace](https://jewelry.allwomenstalk.com/7-gorgeous-jewelry-collections-by-frank-gehry-for-tiffany/)
-- [pretty barrettes for adults](https://hair.allwomenstalk.com/7-beautiful-barrettes/)
-- [heart locks](https://jewelry.allwomenstalk.com/7-gorgeous-pieces-from-the-tiffany-locks-collection/)
-- [tiffany crown key](https://jewelry.allwomenstalk.com/7-beautiful-tiffany-key-pendants/)
-- [lucca scooter](https://jewelry.allwomenstalk.com/7-great-necklaces-by-monserat-de-lucca/)
 - [memorable necklaces](https://jewelry.allwomenstalk.com/memorable-necklaces/)
-- [8 Gorgeous Tiffany Key Rings ...](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-key-rings/)
-- [9 Beautiful Tiffany Charms ...](https://jewelry.allwomenstalk.com/9-beautiful-tiffany-charms/)
+- [heart locks](https://jewelry.allwomenstalk.com/7-gorgeous-pieces-from-the-tiffany-locks-collection/)
+- [tiffany gehry necklace](https://jewelry.allwomenstalk.com/7-gorgeous-jewelry-collections-by-frank-gehry-for-tiffany/)
+- [paloma graffiti](https://jewelry.allwomenstalk.com/7-pretty-pieces-from-the-paloma-picasso-graffiti-collection/)
+- [pretty barrettes for adults](https://hair.allwomenstalk.com/7-beautiful-barrettes/)
+- [lucca scooter](https://jewelry.allwomenstalk.com/7-great-necklaces-by-monserat-de-lucca/)
+- [8 Cute Rings for Spring](https://jewelry.allwomenstalk.com/8-cute-rings-for-spring/)
+- [loveajewelry](https://jewelry.allwomenstalk.com/8-ways-to-store-your-jewellery/)
+- [8 Amazing Bangles](https://jewelry.allwomenstalk.com/8-amazing-bangles/)
+- [tiffany crown key](https://jewelry.allwomenstalk.com/7-beautiful-tiffany-key-pendants/)
+- [8 Gorgeous Tiffany Key Rings](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-key-rings/)
+- [9 Beautiful Tiffany Charms](https://jewelry.allwomenstalk.com/9-beautiful-tiffany-charms/)
 
 ## Site Information
 

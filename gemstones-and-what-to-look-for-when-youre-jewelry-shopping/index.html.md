@@ -1,12 +1,12 @@
 ---
-title: "7 Gemstones and What to Look for when You're Jewelry Shopping ..."
-description: "Amethyst; Emerald; Garnet; Ruby; Sapphire"
+title: "7 Gemstones and What to Look for when You're Jewelry Shopping"
+description: "If you're a fan of all that glitters and sparkles, then you're probably a fan of gemstones and jewelry, so this list of gemstones and what to look for…"
 url: "https://jewelry.allwomenstalk.com/gemstones-and-what-to-look-for-when-youre-jewelry-shopping/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Gemstones and What to Look for when You're Jewelry Shopping ...
+# 7 Gemstones and What to Look for when You're Jewelry Shopping
 
 If you're a fan of all that glitters and sparkles, then you're probably a fan of gemstones and jewelry, so this list of gemstones and what to look for when you're jewelry shopping may help when you're on your next jewelry shopping trip. Marilyn was right when she said that diamonds were a girl's best friend, but what she didn't acknowledge was the fact that rubies, emeralds and sapphires were also great pals! There are some lexical terms you may want to familiarize yourself with before you go jewelry shopping, just so that you can dazzle your shopping partner with your knowledge. For example, do you know your carat from your inclusion? A carat is a unit of weight in a gemstone and is not be confused with the vegetable addition to your detox smoothie, whilst an inclusion is essentially a bubbly blemish in the stone. So, now that you're armed with a little gemstone jargon, here are some things to look for when you're jewelry shopping.
 
@@ -58,18 +58,18 @@ Remember, if you're looking for semi-precious stones in your jewelry, then ensur
 
 ## Related Posts
 
-- [10 Beautiful Gold Necklaces You'll Never Want off ...](https://jewelry.allwomenstalk.com/beautiful-gold-necklaces-youll-never-want-off-your-neck/)
-- [7 Must-Have Jewelry Pieces for Spring ...](https://jewelry.allwomenstalk.com/must-have-jewelry-pieces-for-spring/)
-- [Too Much Bling? 10 of the Most Expensive Celeb Eng...](https://celebs.allwomenstalk.com/too-much-bling-of-the-most-expensive-celeb-engagement-rings/)
-- [7 Great Necklaces from Mod Cloth to Add to Your Je...](https://jewelry.allwomenstalk.com/great-necklaces-from-mod-cloth-to-add-to-your-jewelry-box/)
-- [how to wear stud earrings](https://jewelry.allwomenstalk.com/stunning-stud-earrings-that-youll-want-to-wear-on-the-daily/)
 - [pretty gemstones](https://jewelry.allwomenstalk.com/beautiful-gemstones-to-add-to-your-jewellery-collection/)
+- [7 Great Necklaces from Mod Cloth to Add to Your Jewelry Box](https://jewelry.allwomenstalk.com/great-necklaces-from-mod-cloth-to-add-to-your-jewelry-box/)
+- [7 Must-Have Jewelry Pieces for Spring](https://jewelry.allwomenstalk.com/must-have-jewelry-pieces-for-spring/)
+- [7 Gemstones for Your Day-to-Day Fashion Routine](https://jewelry.allwomenstalk.com/gemstones-for-your-day-to-day-fashion-routine/)
+- [Too Much Bling? 10 of the Most Expensive Celeb Engagement Rings](https://celebs.allwomenstalk.com/too-much-bling-of-the-most-expensive-celeb-engagement-rings/)
+- [Check out Anthropologie's Girliest Accessories](https://fashion.allwomenstalk.com/fabulous-girly-accessories-from-anthropologie/)
+- [10 Beautiful Gold Necklaces You'll Never Want off Your Neck](https://jewelry.allwomenstalk.com/beautiful-gold-necklaces-youll-never-want-off-your-neck/)
+- [how to wear stud earrings](https://jewelry.allwomenstalk.com/stunning-stud-earrings-that-youll-want-to-wear-on-the-daily/)
+- [32 Fantastic Bracelets to Adorn Your Wrist](https://jewelry.allwomenstalk.com/fantastic-bracelets-to-adorn-your-wrist/)
 - [statement jewelry style](https://jewelry.allwomenstalk.com/beautiful-ways-to-wear-statement-jewelry-this-fall/)
-- [7 Gemstones for Your Day-to-Day Fashion Routine .....](https://jewelry.allwomenstalk.com/gemstones-for-your-day-to-day-fashion-routine/)
-- [Check out Anthropologie's Girliest Accessories ...](https://fashion.allwomenstalk.com/fabulous-girly-accessories-from-anthropologie/)
-- [32 Fantastic Bracelets to Adorn Your Wrist ...](https://jewelry.allwomenstalk.com/fantastic-bracelets-to-adorn-your-wrist/)
-- [7 Good Reasons to Invest in Jewelry ...](https://jewelry.allwomenstalk.com/7-good-reasons-to-invest-in-jewelry/)
-- [7 Tips for Choosing an Engagement Ring ...](https://jewelry.allwomenstalk.com/tips-for-choosing-an-engagement-ring/)
+- [7 Good Reasons to Invest in Jewelry](https://jewelry.allwomenstalk.com/7-good-reasons-to-invest-in-jewelry/)
+- [7 Tips for Choosing an Engagement Ring](https://jewelry.allwomenstalk.com/tips-for-choosing-an-engagement-ring/)
 
 ## Site Information
 

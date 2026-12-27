@@ -1,12 +1,12 @@
 ---
-title: "One2Three Jewelry - a Ukrainian Jewelry Brand to Love ..."
-description: "Natural Gemstones; Sustainable Gold; Custom Engagement Rings; Diamonds for Every Day; Craftsmanship and Care"
+title: "One2Three Jewelry - a Ukrainian Jewelry Brand to Love"
+description: "Meet One2Three Jewelry - it's a family brand from Ukraine."
 url: "https://jewelry.allwomenstalk.com/one-2-three-jewelry-ukrainian-brand/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2022-06-02"
 ---
 
-# One2Three Jewelry \- a Ukrainian Jewelry Brand to Love ...
+# One2Three Jewelry \- a Ukrainian Jewelry Brand to Love
 
 Meet [One2Three Jewelry](https://one2threejewelry.com/) - it's a family brand from Ukraine. Our story is the story of affordable gem and diamond jewelry that can bring you pleasure on a daily basis. We founded One2Three Jewelry in Kyiv, Ukraine more than 14 years ago when we purchased our first gemstone. Since then, thousands of stones have passed through our hands. We constantly travel to the gem mines of Sri Lanka, Burma, Thailand to find truly unique stones of the highest quality from first-hand. Each of them we selected carefully so that they could be set up in each piece of unique jewelry. Moreover, they are ethically sourced.
 
@@ -40,18 +40,18 @@ Every product in our shop is made with care in our Kyiv jewelry studio. Handmade
 
 ## Related Posts
 
-- [medium tattoos ideas](https://bodyart.allwomenstalk.com/medium-tattoo-ideas/)
-- [Amsterdam: Are Men Ready for Jewellery?](https://allwomenstalk.com/amsterdam-are-men-ready-for-jewellery/)
-- [Get Inspired: Unique Dinosaur Tattoo Ideas! ...](https://bodyart.allwomenstalk.com/dinosaur-tattoo-ideas/)
-- [Color's Glamour: Colored Gemstones](https://allwomenstalk.com/colors-glamour-colored-gemstones/)
-- [Discover Fascinating and Unique Raven Tattoo Desig...](https://baking.allwomenstalk.com/raven-tattoo-ideas/)
-- [hourglass tattoo drawings](https://bodyart.allwomenstalk.com/hour-glass-tattoo-ideas/)
-- [symbolic rings](https://allwomenstalk.com/symbolic-rings-gold-modern-jewelry/)
-- [meaningful tattoo ideas for men](https://bodyart.allwomenstalk.com/tattoo-ideas-for-men/)
 - [how to buy antique engagement rings](https://allwomenstalk.com/tips-buying-vintage-engagement-ring-birmingham/)
+- [symbolic rings](https://allwomenstalk.com/symbolic-rings-gold-modern-jewelry/)
+- [hourglass tattoo drawings](https://bodyart.allwomenstalk.com/hour-glass-tattoo-ideas/)
+- [Get Inspired: Unique Dinosaur Tattoo Ideas!](https://bodyart.allwomenstalk.com/dinosaur-tattoo-ideas/)
+- [medium tattoos ideas](https://bodyart.allwomenstalk.com/medium-tattoo-ideas/)
+- [meaningful tattoo ideas for men](https://bodyart.allwomenstalk.com/tattoo-ideas-for-men/)
 - [natural tattoo ideas](https://bodyart.allwomenstalk.com/nature-tattoo-ideas/)
-- [4 Beautiful Bridal Clutches You'll Love ...](https://wedding.allwomenstalk.com/4-beautiful-bridal-clutches-youll-love/)
-- [7 Beautiful Hand Stamped Jewelry Pieces ...](https://jewelry.allwomenstalk.com/7-beautiful-hand-stamped-jewelry-pieces/)
+- [Discover Fascinating and Unique Raven Tattoo Designs](https://baking.allwomenstalk.com/raven-tattoo-ideas/)
+- [Color's Glamour: Colored Gemstones](https://allwomenstalk.com/colors-glamour-colored-gemstones/)
+- [Amsterdam: Are Men Ready for Jewellery?](https://allwomenstalk.com/amsterdam-are-men-ready-for-jewellery/)
+- [4 Beautiful Bridal Clutches You'll Love](https://wedding.allwomenstalk.com/4-beautiful-bridal-clutches-youll-love/)
+- [7 Beautiful Hand Stamped Jewelry Pieces](https://jewelry.allwomenstalk.com/7-beautiful-hand-stamped-jewelry-pieces/)
 
 ## Site Information
 

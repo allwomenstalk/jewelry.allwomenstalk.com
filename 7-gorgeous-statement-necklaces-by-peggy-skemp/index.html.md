@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Statement Necklaces by Peggy Skemp ..."
-description: "Peggy Skemp Half Heart Necklace; Peggy Skemp Tentacle Necklace with Black Diamonds; Peggy Skemp Tiny Tentacle Necklace"
+title: "7 Gorgeous Statement Necklaces by Peggy Skemp"
+description: "One quick peek at Peggy Skemp’s jewelry designs and one thing’s clear: she has a thing for science. All of her pieces are incredibly detailed."
 url: "https://jewelry.allwomenstalk.com/7-gorgeous-statement-necklaces-by-peggy-skemp/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Gorgeous Statement Necklaces by Peggy Skemp ...
+# 7 Gorgeous Statement Necklaces by Peggy Skemp
 
 One quick peek at Peggy Skemp’s jewelry designs and one thing’s clear: she has a thing for science. All of her pieces are incredibly detailed. Each tiny curling tentacle has dozens of suction cups, the hearts come in accurate dorsal or ventral views, and the antlers are regal and delicate, art imitating life to the extreme. If you’re not familiar with Skemp’s work, you really need to get acquainted. Here are 7 gorgeous statement necklaces by Peggy Skemp.
 
@@ -49,18 +49,18 @@ These are just a few of the gorgeous pieces in Peggy Skemp’s portfolio, and if
 
 ## Related Posts
 
-- [tiffany jewelry wedding rings](https://jewelry.allwomenstalk.com/7-handsome-mens-wedding-bands-from-tiffany/)
-- [10 Fab-Looking Bangles ...](https://jewelry.allwomenstalk.com/10-fab-looking-bangles/)
-- [anthropologie doll](https://jewelry.allwomenstalk.com/7-unusual-rings-from-anthropologie/)
-- [7 Sweet Little Rings ...](https://jewelry.allwomenstalk.com/7-sweet-little-rings/)
 - [is marc jacobs jewelry real](https://jewelry.allwomenstalk.com/7-hot-marc-jacobs-necklaces/)
-- [links of london cupcake charm](https://jewelry.allwomenstalk.com/8-sweet-charms-to-add-to-your-collection/)
-- [7 Chic Cuffs ...](https://jewelry.allwomenstalk.com/7-chic-cuffs/)
-- [7 Sweet Jewelry Pieces by Chocolate & Steel ...](https://jewelry.allwomenstalk.com/7-sweet-jewelry-pieces-by-chocolate-steel/)
+- [7 Sweet Little Rings](https://jewelry.allwomenstalk.com/7-sweet-little-rings/)
+- [10 Fab-Looking Bangles](https://jewelry.allwomenstalk.com/10-fab-looking-bangles/)
+- [7 Chic Cuffs](https://jewelry.allwomenstalk.com/7-chic-cuffs/)
 - [peacock hair style](https://hair.allwomenstalk.com/trendy-peacock-hair-accessories/)
 - [tiffany's key ring](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-key-rings/)
-- [7 Beautiful Pieces of Jewelry by Wendy Mink ...](https://jewelry.allwomenstalk.com/7-beautiful-pieces-of-jewelry-by-wendy-mink/)
-- [7 Great Necklaces by Monserat De Lucca ...](https://jewelry.allwomenstalk.com/7-great-necklaces-by-monserat-de-lucca/)
+- [anthropologie doll](https://jewelry.allwomenstalk.com/7-unusual-rings-from-anthropologie/)
+- [tiffany jewelry wedding rings](https://jewelry.allwomenstalk.com/7-handsome-mens-wedding-bands-from-tiffany/)
+- [links of london cupcake charm](https://jewelry.allwomenstalk.com/8-sweet-charms-to-add-to-your-collection/)
+- [7 Sweet Jewelry Pieces by Chocolate & Steel](https://jewelry.allwomenstalk.com/7-sweet-jewelry-pieces-by-chocolate-steel/)
+- [7 Beautiful Pieces of Jewelry by Wendy Mink](https://jewelry.allwomenstalk.com/7-beautiful-pieces-of-jewelry-by-wendy-mink/)
+- [7 Great Necklaces by Monserat De Lucca](https://jewelry.allwomenstalk.com/7-great-necklaces-by-monserat-de-lucca/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Geometric Jewels for Fall ..."
-description: "Annie Costello Quiddiem Necklace; Swarovski Segment Ring; Topshop Triangle Geo Drop Earrings; Forever21 Opaque Faux Stone Bracelet in Ivory and Gold"
+title: "8 Geometric Jewels for Fall"
+description: "Accessories start to take shape this season so adorn yourself with architectural shapes, structured lines and art deco inspiration with geometric jewels…"
 url: "https://jewelry.allwomenstalk.com/geometric-jewels-for-fall/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Geometric Jewels for Fall ...
+# 8 Geometric Jewels for Fall
 
 Accessories start to take shape this season so adorn yourself with architectural shapes, structured lines and art deco inspiration with geometric jewels for fall. Dimensional designs include arcs and angles in pendants and jewelry structure to create both chunky and sleek geometric jewels for fall. Get in shape this season with these 8 geometric jewels for fall.
 
@@ -55,27 +55,27 @@ A large dramatic cuff is a must-have jewelry piece for fall. The Egyptian inspir
 
 ## 8. Kate Spade Clean Break Statement Necklace
 
-_ **Price:** $228 at [katespade.com](http://www.katespade.com?ref=allwomenstalk.com)
+![Kate Spade Clean Break Statement Necklace](https://resize.allw.mn/1028x0/filters:format(webp)/filters:quality(70)/content/jewelry/2012/09/8_kate-spade-clean-break-statement-necklace_554x554.jpg)
+
+**Price:** $228 at [katespade.com](http://www.katespade.com?ref=allwomenstalk.com)
 Chunky and large is the way to go this season when selecting your go-to jewelry pieces for fall. A bold, supersized statement demands attention and adds a shot of glamour to any look. Pair this necklace over a vivid colour blouse or top for an intense pop of colour that is sure to brighten your fall day.
 
 Sizing up the perfect shapes and stones for fall is easy. Opt for geometric structures with clean lines and minimalistic designs to add true depth and dimension to your fall jewelry collection. Big and bold pieces make geometric shapes in-your-face cool. How will you rock this geometric jewel trend?
 
-Top Image Source: bloglovin.com_
-
 ## Related Posts
 
-- [paris stylo pearl](https://jewelry.allwomenstalk.com/pretty-pearl-jewelry/)
 - [loreal paris maximalist eyeshadow timeless](https://jewelry.allwomenstalk.com/fun-ways-to-store-your-jewelry/)
+- [7 Stylish See through Accessories](https://accessories.allwomenstalk.com/stylish-see-through-accessories/)
+- [7 Chic Velvet Accessories](https://fashion.allwomenstalk.com/chic-velvet-accessories/)
+- [paris stylo pearl](https://jewelry.allwomenstalk.com/pretty-pearl-jewelry/)
+- [8 Super Statement Necklaces You Don't Want to Miss out on](https://jewelry.allwomenstalk.com/super-statement-necklaces-you-dont-want-to-miss-out-on/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/adorable-elephant-accessories/)
 - [are brooches fashionable](https://jewelry.allwomenstalk.com/chic-and-stylish-brooches-for-you-to-wear/)
+- [7 Beautiful Charms for the Women in Your Life](https://jewelry.allwomenstalk.com/beautiful-charms-for-the-women-in-your-life/)
 - [affordable accessories for women](https://fashion.allwomenstalk.com/cute-and-cheap-accessories-that-every-girl-should-own/)
-- [7 Beautiful Charms for the Women in Your Life ...](https://jewelry.allwomenstalk.com/beautiful-charms-for-the-women-in-your-life/)
-- [8 Super Statement Necklaces You Don't Want to Miss...](https://jewelry.allwomenstalk.com/super-statement-necklaces-you-dont-want-to-miss-out-on/)
 - [decorative sunglasses](https://fashion.allwomenstalk.com/decorative-sunglasses-for-you-to-wear/)
-- [7 Stylish See through Accessories ...](https://accessories.allwomenstalk.com/stylish-see-through-accessories/)
-- [7 Chic Velvet Accessories ...](https://fashion.allwomenstalk.com/chic-velvet-accessories/)
-- [8 Fabulously Glamorous Bridal Jewelry Sets ...](https://wedding.allwomenstalk.com/fabulously-glamorous-bridal-jewelry-sets/)
-- [8 Animal Inspired Pieces of Jewelry ...](https://jewelry.allwomenstalk.com/8-animal-inspired-pieces-of-jewelry/)
+- [8 Fabulously Glamorous Bridal Jewelry Sets](https://wedding.allwomenstalk.com/fabulously-glamorous-bridal-jewelry-sets/)
+- [8 Animal Inspired Pieces of Jewelry](https://jewelry.allwomenstalk.com/8-animal-inspired-pieces-of-jewelry/)
 
 ## Site Information
 

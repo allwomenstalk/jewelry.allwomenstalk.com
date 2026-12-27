@@ -1,9 +1,9 @@
 ---
 title: "Cannes and De Beers... How Did They Steal the Spotlight Together?"
-description: "The Jewel in the Crown: De Beers’ High Jewellery; The Allure of Diamonds: Capturing Light and Attention"
+description: "Glamour, elegance, and a dash of sparkle-nothing quite captures the enchantment of the Cannes Film Festival like a celebrity shimmering on the red carpet."
 url: "https://jewelry.allwomenstalk.com/de-beers-scarlett-johansson-cannes/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2025-05-28"
 ---
 
 # Cannes and De Beers... How Did They Steal the Spotlight Together?

@@ -1,9 +1,9 @@
 ---
 title: "FRED Paris Force 10 Rise Gives Nautical Design a Geometric Edge"
-description: "From Sailing to Sculptural Jewelry; Three Rows, Several Ways to Catch the Eye; A Motif That Moves Beyond the Ring; Two Designs, Their Own Specifications"
+description: "A cable, a buckle, a line of diamonds: Force 10 Rise builds its identity from a small set of distinctive elements."
 url: "https://jewelry.allwomenstalk.com/fred-paris-force-10-rise-geometric-jewelry/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2026-09-29"
 ---
 
 # FRED Paris Force 10 Rise Gives Nautical Design a Geometric Edge

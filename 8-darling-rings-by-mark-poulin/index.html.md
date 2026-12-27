@@ -1,12 +1,12 @@
 ---
-title: "8 Darling Rings by Mark Poulin ..."
-description: "Silver Kitty Ring; Star-Gazing Puppy Ring; Birdie Love Ring; Unicorn Ring; Star-Kitty Ring"
+title: "8 Darling Rings by Mark Poulin"
+description: "I’ve loved Mark Poulin’s jewelry designs since the first time I spied one of his sweet, stark little animals faces on a necklace."
 url: "https://jewelry.allwomenstalk.com/8-darling-rings-by-mark-poulin/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 8 Darling Rings by Mark Poulin ...
+# 8 Darling Rings by Mark Poulin
 
 I’ve loved Mark Poulin’s jewelry designs since the first time I spied one of his sweet, stark little animals faces on a necklace. His designs are simple and sweet, and so many of them are available exclusively at one of m favorite indie sites, Shana Logic. Whenever I’m feeling blue, I do a little window shopping for an instant bunny or puppy (or raccoon!) inspired pick-me-up. They’re so cute, and so sweet, I just have to share them with you. Prepare for some “awws” and keep reading! Here are 8 darling rings by Mark Poulin.
 
@@ -56,18 +56,18 @@ After seeing all of these adorable rings, you’ll be delighted to know Poulin a
 
 ## Related Posts
 
-- [tiffany yellow diamond necklace worth](https://jewelry.allwomenstalk.com/7-gorgeous-yellow-diamonds-by-tiffany/)
-- [marc jacobs j marc rings](https://jewelry.allwomenstalk.com/7-adorable-marc-jacobs-rings/)
+- [7 Beautiful Hand Stamped Jewelry Pieces](https://jewelry.allwomenstalk.com/7-beautiful-hand-stamped-jewelry-pieces/)
 - [unusual lilies](https://gardening.allwomenstalk.com/unique-lilies/)
 - [mark jacobs jewelry](https://jewelry.allwomenstalk.com/8-cool-marc-jacobs-watches/)
-- [7 Gorgeous Necklaces by Susie Ghahremani ...](https://jewelry.allwomenstalk.com/7-gorgeous-necklaces-by-susie-ghahremani/)
-- [7 Beautiful Hand Stamped Jewelry Pieces ...](https://jewelry.allwomenstalk.com/7-beautiful-hand-stamped-jewelry-pieces/)
-- [cuff links tiffany](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-cuff-links/)
-- [hair pins clips](https://hair.allwomenstalk.com/cute-bobby-pins-and-clips/)
-- [5 Beautiful Red Flowers ...](https://gardening.allwomenstalk.com/beautiful-red-flowers/)
+- [tiffany yellow diamond necklace worth](https://jewelry.allwomenstalk.com/7-gorgeous-yellow-diamonds-by-tiffany/)
+- [marc jacobs j marc rings](https://jewelry.allwomenstalk.com/7-adorable-marc-jacobs-rings/)
 - [gold bean earrings](https://jewelry.allwomenstalk.com/7-darling-pieces-from-the-elsa-peretti-bean-collection/)
-- [5 Beautiful Rings for the Bride and Her Bridesmaid...](https://wedding.allwomenstalk.com/5-beautiful-rings-for-the-bride-and-her-bridesmaids/)
-- [8 Gorgeous Tiffany Key Rings ...](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-key-rings/)
+- [5 Beautiful Red Flowers](https://gardening.allwomenstalk.com/beautiful-red-flowers/)
+- [cuff links tiffany](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-cuff-links/)
+- [7 Gorgeous Necklaces by Susie Ghahremani](https://jewelry.allwomenstalk.com/7-gorgeous-necklaces-by-susie-ghahremani/)
+- [hair pins clips](https://hair.allwomenstalk.com/cute-bobby-pins-and-clips/)
+- [5 Beautiful Rings for the Bride and Her Bridesmaids](https://wedding.allwomenstalk.com/5-beautiful-rings-for-the-bride-and-her-bridesmaids/)
+- [8 Gorgeous Tiffany Key Rings](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-key-rings/)
 
 ## Site Information
 

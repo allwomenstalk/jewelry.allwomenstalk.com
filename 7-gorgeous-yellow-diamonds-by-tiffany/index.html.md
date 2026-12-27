@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Yellow Diamonds by Tiffany ..."
-description: "Tiffany Keys round Kaleidoscope Key Pendant; Tiffany Bezet Yellow Diamond Ring; Tiffany Soleste Yellow Diamond Ring; Elsa Peretti Open Heart Pendant"
+title: "7 Gorgeous Yellow Diamonds by Tiffany"
+description: "I love diamonds… but not the plain white ones. I prefer the colorful ones, the ones that sparkle and shine in every color of the rainbow!"
 url: "https://jewelry.allwomenstalk.com/7-gorgeous-yellow-diamonds-by-tiffany/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Gorgeous Yellow Diamonds by Tiffany ...
+# 7 Gorgeous Yellow Diamonds by Tiffany
 
 I love diamonds… but not the plain white ones. I prefer the colorful ones, the ones that sparkle and shine in every color of the rainbow! Colored diamonds are sturdier than their similarly-hued counterparts, like citrines and sapphires and emeralds, so they last longer, too! I’m especially fond of yellow diamonds, and my favorite jewelry designer, Tiffany, has an entire line of them I adore. You need to see them! Here are 7 gorgeous yellow diamonds by Tiffany…
 
@@ -49,18 +49,18 @@ Now that you’ve seen part of the Tiffany yellow diamonds line, I’m sure you�
 
 ## Related Posts
 
-- [5 Beautiful Red Flowers ...](https://gardening.allwomenstalk.com/beautiful-red-flowers/)
-- [cuff links tiffany](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-cuff-links/)
-- [punching knuckle rings](https://jewelry.allwomenstalk.com/7-rings-that-will-pack-a-punch/)
-- [best tiffany bracelet](https://jewelry.allwomenstalk.com/tiffany-necklaces-to-wear-every-day/)
-- [cute outfits for the fair](https://jewelry.allwomenstalk.com/7-cute-marc-jacobs-earrings/)
-- [7 Gorgeous Necklaces by Susie Ghahremani ...](https://jewelry.allwomenstalk.com/7-gorgeous-necklaces-by-susie-ghahremani/)
-- [love waits purity ring](https://jewelry.allwomenstalk.com/7-sweet-purity-rings/)
-- [gold bean earrings](https://jewelry.allwomenstalk.com/7-darling-pieces-from-the-elsa-peretti-bean-collection/)
-- [hair pins clips](https://hair.allwomenstalk.com/cute-bobby-pins-and-clips/)
 - [marc jacobs j marc rings](https://jewelry.allwomenstalk.com/7-adorable-marc-jacobs-rings/)
-- [8 Gorgeous Tiffany Handbags ...](https://bags.allwomenstalk.com/8-gorgeous-tiffany-handbags/)
-- [8 Gorgeous Tiffany Key Rings ...](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-key-rings/)
+- [gold bean earrings](https://jewelry.allwomenstalk.com/7-darling-pieces-from-the-elsa-peretti-bean-collection/)
+- [5 Beautiful Red Flowers](https://gardening.allwomenstalk.com/beautiful-red-flowers/)
+- [cuff links tiffany](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-cuff-links/)
+- [7 Gorgeous Necklaces by Susie Ghahremani](https://jewelry.allwomenstalk.com/7-gorgeous-necklaces-by-susie-ghahremani/)
+- [hair pins clips](https://hair.allwomenstalk.com/cute-bobby-pins-and-clips/)
+- [love waits purity ring](https://jewelry.allwomenstalk.com/7-sweet-purity-rings/)
+- [punching knuckle rings](https://jewelry.allwomenstalk.com/7-rings-that-will-pack-a-punch/)
+- [cute outfits for the fair](https://jewelry.allwomenstalk.com/7-cute-marc-jacobs-earrings/)
+- [best tiffany bracelet](https://jewelry.allwomenstalk.com/tiffany-necklaces-to-wear-every-day/)
+- [8 Gorgeous Tiffany Handbags](https://bags.allwomenstalk.com/8-gorgeous-tiffany-handbags/)
+- [8 Gorgeous Tiffany Key Rings](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-key-rings/)
 
 ## Site Information
 

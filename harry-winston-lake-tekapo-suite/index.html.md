@@ -1,9 +1,9 @@
 ---
 title: "When Nature Inspires: Inside Harry Winston's Lake Tekapo Suite"
-description: "From the lakeshore to the jewelry; Why the stones work together; Another side of Harry Winston’s color palette"
+description: "Blue-violet tanzanites, diamonds and an orange-pink tourmaline give Harry Winston ’s Lake Tekapo Suite its distinctive palette."
 url: "https://jewelry.allwomenstalk.com/harry-winston-lake-tekapo-suite/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2026-11-08"
 ---
 
 # When Nature Inspires: Inside Harry Winston's Lake Tekapo Suite

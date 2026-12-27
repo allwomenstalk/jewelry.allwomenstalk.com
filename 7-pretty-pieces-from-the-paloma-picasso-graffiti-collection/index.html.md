@@ -1,12 +1,12 @@
 ---
-title: "7 Pretty Pieces from the Paloma Picasso Graffiti Collection ..."
-description: "Paloma Picasso Love Disc Charm and Chain; Paloma Picasso Love Ring; Paloma Picasso Love & Kisses Ring; Paloma Picasso Love & Kisses Pendant"
+title: "7 Pretty Pieces from the Paloma Picasso Graffiti Collection"
+description: ", and to date, one of my favorite of her collections is Graffiti. Every piece is bold, but sweet, contemporary yet classic."
 url: "https://jewelry.allwomenstalk.com/7-pretty-pieces-from-the-paloma-picasso-graffiti-collection/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Pretty Pieces from the Paloma Picasso Graffiti Collection ...
+# 7 Pretty Pieces from the Paloma Picasso Graffiti Collection
 
 Since 1980, Pablo Picassoâ€™s youngest daughter, Paloma, has been designing jewelry for Tiffany & Co., and to date, one of my favorite of her collections is Graffiti. Every piece is bold, but sweet, contemporary yet classic. To illustrate my point, and perhaps convert a few new fans, here are several pretty pieces from the Paloma Picasso Graffiti collection.
 
@@ -63,18 +63,18 @@ With so many pretty pieces to choose from, with so many sweet sentiments, thereâ
 
 ## Related Posts
 
-- [mark poulin jewelry](https://jewelry.allwomenstalk.com/8-darling-rings-by-mark-poulin/)
-- [unusual lilies](https://gardening.allwomenstalk.com/unique-lilies/)
-- [7 Beautiful Hand Stamped Jewelry Pieces ...](https://jewelry.allwomenstalk.com/7-beautiful-hand-stamped-jewelry-pieces/)
-- [loveajewelry](https://jewelry.allwomenstalk.com/8-ways-to-store-your-jewellery/)
-- [mark jacobs jewelry](https://jewelry.allwomenstalk.com/8-cool-marc-jacobs-watches/)
-- [tiffany crown key](https://jewelry.allwomenstalk.com/7-beautiful-tiffany-key-pendants/)
-- [8 Cute Rings for Spring ...](https://jewelry.allwomenstalk.com/8-cute-rings-for-spring/)
-- [lucca scooter](https://jewelry.allwomenstalk.com/7-great-necklaces-by-monserat-de-lucca/)
 - [pretty barrettes for adults](https://hair.allwomenstalk.com/7-beautiful-barrettes/)
-- [8 Amazing Bangles ...](https://jewelry.allwomenstalk.com/8-amazing-bangles/)
-- [7 Pretty Purses by Melie Bianco ...](https://bags.allwomenstalk.com/pretty-purses-by-melie-bianco/)
-- [7 Beautiful Pieces of Jewelry by Wendy Mink ...](https://jewelry.allwomenstalk.com/7-beautiful-pieces-of-jewelry-by-wendy-mink/)
+- [lucca scooter](https://jewelry.allwomenstalk.com/7-great-necklaces-by-monserat-de-lucca/)
+- [8 Cute Rings for Spring](https://jewelry.allwomenstalk.com/8-cute-rings-for-spring/)
+- [loveajewelry](https://jewelry.allwomenstalk.com/8-ways-to-store-your-jewellery/)
+- [8 Amazing Bangles](https://jewelry.allwomenstalk.com/8-amazing-bangles/)
+- [tiffany crown key](https://jewelry.allwomenstalk.com/7-beautiful-tiffany-key-pendants/)
+- [mark poulin jewelry](https://jewelry.allwomenstalk.com/8-darling-rings-by-mark-poulin/)
+- [7 Beautiful Hand Stamped Jewelry Pieces](https://jewelry.allwomenstalk.com/7-beautiful-hand-stamped-jewelry-pieces/)
+- [unusual lilies](https://gardening.allwomenstalk.com/unique-lilies/)
+- [mark jacobs jewelry](https://jewelry.allwomenstalk.com/8-cool-marc-jacobs-watches/)
+- [7 Pretty Purses by Melie Bianco](https://bags.allwomenstalk.com/pretty-purses-by-melie-bianco/)
+- [7 Beautiful Pieces of Jewelry by Wendy Mink](https://jewelry.allwomenstalk.com/7-beautiful-pieces-of-jewelry-by-wendy-mink/)
 
 ## Site Information
 

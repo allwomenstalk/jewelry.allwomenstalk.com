@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Jewelry Collections by Frank Gehry for Tiffany ..."
-description: "Frank Gehry Leaves Bracelet; Frank Gehry Hearts Pendant; Frank Gehry Fish Necklace; Frank Gehry Torque Open Pendant; Frank Gehry Orchid Double-Drop Earrings"
+title: "7 Gorgeous Jewelry Collections by Frank Gehry for Tiffany"
+description: "Did you know that renowned architect Frank Gehry designs jewelry for Tiffany?"
 url: "https://jewelry.allwomenstalk.com/7-gorgeous-jewelry-collections-by-frank-gehry-for-tiffany/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 7 Gorgeous Jewelry Collections by Frank Gehry for Tiffany ...
+# 7 Gorgeous Jewelry Collections by Frank Gehry for Tiffany
 
 Did you know that renowned architect Frank Gehry designs jewelry for Tiffany? He’s the extraordinarily creative and talented man who, among other things, designed the titanium-covered Guggenheim Museum, and also a top hat for Lady Gaga (with, oddly enough, his iPhone). His vision is incredibly unique, modern, fluid… and this vision is evident in his collections for Tiffany. Here are 7 gorgeous jewelry collections by Frank Gehry for Tiffany, with one shining example of each.
 
@@ -64,17 +64,17 @@ Now that you’ve seen these 7 Frank Gehry collections, you’re bound to be a n
 ## Related Posts
 
 - [paloma graffiti](https://jewelry.allwomenstalk.com/7-pretty-pieces-from-the-paloma-picasso-graffiti-collection/)
-- [8 Amazing Bangles ...](https://jewelry.allwomenstalk.com/8-amazing-bangles/)
-- [loveajewelry](https://jewelry.allwomenstalk.com/8-ways-to-store-your-jewellery/)
 - [pretty barrettes for adults](https://hair.allwomenstalk.com/7-beautiful-barrettes/)
-- [mark poulin jewelry](https://jewelry.allwomenstalk.com/8-darling-rings-by-mark-poulin/)
 - [lucca scooter](https://jewelry.allwomenstalk.com/7-great-necklaces-by-monserat-de-lucca/)
-- [8 Cute Rings for Spring ...](https://jewelry.allwomenstalk.com/8-cute-rings-for-spring/)
+- [8 Cute Rings for Spring](https://jewelry.allwomenstalk.com/8-cute-rings-for-spring/)
+- [loveajewelry](https://jewelry.allwomenstalk.com/8-ways-to-store-your-jewellery/)
+- [8 Amazing Bangles](https://jewelry.allwomenstalk.com/8-amazing-bangles/)
 - [tiffany crown key](https://jewelry.allwomenstalk.com/7-beautiful-tiffany-key-pendants/)
+- [mark poulin jewelry](https://jewelry.allwomenstalk.com/8-darling-rings-by-mark-poulin/)
+- [7 Beautiful Hand Stamped Jewelry Pieces](https://jewelry.allwomenstalk.com/7-beautiful-hand-stamped-jewelry-pieces/)
 - [unusual lilies](https://gardening.allwomenstalk.com/unique-lilies/)
-- [7 Beautiful Hand Stamped Jewelry Pieces ...](https://jewelry.allwomenstalk.com/7-beautiful-hand-stamped-jewelry-pieces/)
-- [9 Beautiful Tiffany Charms ...](https://jewelry.allwomenstalk.com/9-beautiful-tiffany-charms/)
-- [8 Amazing Brooches by Tiffany ...](https://jewelry.allwomenstalk.com/8-amazing-brooches-by-tiffany/)
+- [9 Beautiful Tiffany Charms](https://jewelry.allwomenstalk.com/9-beautiful-tiffany-charms/)
+- [8 Amazing Brooches by Tiffany](https://jewelry.allwomenstalk.com/8-amazing-brooches-by-tiffany/)
 
 ## Site Information
 

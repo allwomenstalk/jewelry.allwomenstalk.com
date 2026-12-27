@@ -1,12 +1,12 @@
 ---
-title: "8 Skull Detailed Jewellery ..."
-description: "Alexander McQueen Swarovski Crystal Flower and Skull Bracelet; Topshop Skull Tassel Pendant; Daisy Knights 22-Karat Gold-Vermeil Skull Ring"
+title: "8 Skull Detailed Jewellery"
+description: "Add some edge to your jewellery collection with a few skull detailed pieces."
 url: "https://jewelry.allwomenstalk.com/skull-detailed-jewellery/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2020-12-14"
 ---
 
-# 8 Skull Detailed Jewellery ...
+# 8 Skull Detailed Jewellery
 
 Add some edge to your jewellery collection with a few skull detailed pieces. Take inspiration from high end designer label Alexander McQueen’s use of the macabre motif and incorporate skulls into your everyday attire. From small charms to statement pieces, the look is quite eye catching. Take inspiration from the following skull detailed jewellery pieces.
 
@@ -70,18 +70,18 @@ Whether you are rocking an edgy daytime look or glam cocktail outfit, the skull 
 
 ## Related Posts
 
-- [8animal](https://jewelry.allwomenstalk.com/animal-inspired-rings/)
-- [8 Gorgeous Layering Necklaces ...](https://jewelry.allwomenstalk.com/gorgeous-layering-necklaces/)
-- [betsey johnson jewelry wholesale](https://jewelry.allwomenstalk.com/colorful-betsey-johnson-earrings/)
 - [rings with crystals](https://jewelry.allwomenstalk.com/raw-crystal-rings/)
 - [filegrei jeweleru](https://jewelry.allwomenstalk.com/gorgeous-filigree-jewelry/)
-- [7 Choker Necklaces ...](https://jewelry.allwomenstalk.com/choker-necklaces/)
-- [vintage inspired jewelry](https://jewelry.allwomenstalk.com/vintage-inspired-pieces-of-jewellery/)
 - [kate spade engagement rings](https://jewelry.allwomenstalk.com/gorgeous-glittery-kate-spade-rings/)
+- [8 Gorgeous Layering Necklaces](https://jewelry.allwomenstalk.com/gorgeous-layering-necklaces/)
+- [7 Choker Necklaces](https://jewelry.allwomenstalk.com/choker-necklaces/)
 - [how to make a multi strand necklace](https://jewelry.allwomenstalk.com/stunning-multi-strand-necklaces/)
-- [7 Sparkly Tiaras ...](https://jewelry.allwomenstalk.com/sparkly-tiaras/)
-- [8 Fabulously Glamorous Bridal Jewelry Sets ...](https://wedding.allwomenstalk.com/fabulously-glamorous-bridal-jewelry-sets/)
-- [8 Hot Hoop Earrings ...](https://jewelry.allwomenstalk.com/8-hot-hoop-earrings/)
+- [vintage inspired jewelry](https://jewelry.allwomenstalk.com/vintage-inspired-pieces-of-jewellery/)
+- [8animal](https://jewelry.allwomenstalk.com/animal-inspired-rings/)
+- [betsey johnson jewelry wholesale](https://jewelry.allwomenstalk.com/colorful-betsey-johnson-earrings/)
+- [7 Sparkly Tiaras](https://jewelry.allwomenstalk.com/sparkly-tiaras/)
+- [8 Fabulously Glamorous Bridal Jewelry Sets](https://wedding.allwomenstalk.com/fabulously-glamorous-bridal-jewelry-sets/)
+- [8 Hot Hoop Earrings](https://jewelry.allwomenstalk.com/8-hot-hoop-earrings/)
 
 ## Site Information
 

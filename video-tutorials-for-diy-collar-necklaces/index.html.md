@@ -1,12 +1,12 @@
 ---
-title: "7 Video Tutorials for DIY Collar Necklaces ..."
-description: "Studded Collar Necklace; Pearl-Embellished Peter Pan Collar Necklace; Pearls, Studs, Sparkles; Chain Peter Pan Necklace; Chain Collar Necklace"
+title: "7 Video Tutorials for DIY Collar Necklaces"
+description: "DIY collar necklaces are the perfect way to save and look super trendy which, I’m sure you’ll agree, is a great reason to learn how to make a collar…"
 url: "https://jewelry.allwomenstalk.com/video-tutorials-for-diy-collar-necklaces/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 7 Video Tutorials for DIY Collar Necklaces ...
+# 7 Video Tutorials for DIY Collar Necklaces
 
 DIY collar necklaces are the perfect way to save and look super trendy which, I’m sure you’ll agree, is a great reason to learn how to make a collar necklace all by yourself! DIY it, put your imagination into it and you’ll never feel torn between two equally great pieces or tempted by those fantastic yet quite pricey designer jewels. They are fun to do, a perfect project idea to consider next and a must-have no fashionista could say no to. Why wait, then? Take a look at these videos below and pick the DIY collar necklace tutorial you like the most.
 
@@ -42,18 +42,18 @@ Have you been wondering how to make a collar necklace? Well, hopefully these tut
 
 ## Related Posts
 
-- [valentines banners](https://diy.allwomenstalk.com/delightful-diy-valentines-day-banners/)
-- [old scrabble tiles](https://diy.allwomenstalk.com/creative-ways-to-upcycle-scrabble-tiles/)
-- [supreme bookends](https://diy.allwomenstalk.com/beautifully-creative-diy-bookends/)
 - [craft of elephant](https://diy.allwomenstalk.com/enchanting-diy-elephant-craft-projects/)
-- [ideas for old cribs](https://diy.allwomenstalk.com/up-cycle-ideas-for-outgrown-cribs/)
+- [valentines banners](https://diy.allwomenstalk.com/delightful-diy-valentines-day-banners/)
+- [make a coat rack](https://diy.allwomenstalk.com/creative-diy-coat-racks/)
 - [diy valentines wreaths](https://diy.allwomenstalk.com/lovely-diy-valentines-day-wreaths/)
-- [hula hoop chandelier](https://diy.allwomenstalk.com/clever-ways-to-reuse-hula-hoops/)
+- [ideas for old cribs](https://diy.allwomenstalk.com/up-cycle-ideas-for-outgrown-cribs/)
 - [glass vase wedding centerpieces](https://diy.allwomenstalk.com/simple-diy-wedding-centerpieces/)
 - [do it yourself drawer organizers](https://diy.allwomenstalk.com/awesome-diy-drawer-organizers/)
-- [make a coat rack](https://diy.allwomenstalk.com/creative-diy-coat-racks/)
-- [7 Tutorials on Making DIY Hair Accessories ...](https://hair.allwomenstalk.com/tutorials-on-making-diy-hair-accessories/)
-- [7 Super Trendy Hair Jewelry ...](https://allwomenstalk.com/7-super-trendy-hair-jewelry/)
+- [old scrabble tiles](https://diy.allwomenstalk.com/creative-ways-to-upcycle-scrabble-tiles/)
+- [hula hoop chandelier](https://diy.allwomenstalk.com/clever-ways-to-reuse-hula-hoops/)
+- [supreme bookends](https://diy.allwomenstalk.com/beautifully-creative-diy-bookends/)
+- [7 Tutorials on Making DIY Hair Accessories](https://hair.allwomenstalk.com/tutorials-on-making-diy-hair-accessories/)
+- [7 Super Trendy Hair Jewelry](https://allwomenstalk.com/7-super-trendy-hair-jewelry/)
 
 ## Site Information
 

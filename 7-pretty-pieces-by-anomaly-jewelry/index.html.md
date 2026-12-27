@@ -1,12 +1,12 @@
 ---
-title: "7 Pretty Pieces by Anomaly Jewelry ..."
-description: "Anomaly Jewelry Sweet Tooth Necklace - Fawn; Anomaly Jewelry Silver Winged Seahorse Necklace; Anomaly Jewelry Silver Unicorn Necklace"
+title: "7 Pretty Pieces by Anomaly Jewelry"
+description: "I confess I have an unnatural addiction to jewelry, and to Etsy."
 url: "https://jewelry.allwomenstalk.com/7-pretty-pieces-by-anomaly-jewelry/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Pretty Pieces by Anomaly Jewelry ...
+# 7 Pretty Pieces by Anomaly Jewelry
 
 I confess I have an unnatural addiction to jewelry, and to Etsy. A quick peek inside my over-flowing jewelry box will be telling - this addiction is starting to get out of hand, but I do have lots of cute pieces! I’ve recently discovered a designer called Anomaly Jewelry, so my addiction’s not going to be cured anytime soon. Want to see why? Here are 7 pretty pieces by Anomaly Jewelry.
 
@@ -51,18 +51,18 @@ Now that you’ve seen all of these pieces by Anomaly Jewelry, do you see why I�
 
 ## Related Posts
 
-- [8 Super-Cute Dinosaur Accessories ...](https://jewelry.allwomenstalk.com/8-super-cute-dinosaur-accessories/)
-- [elsa peretti mesh scarf necklace](https://jewelry.allwomenstalk.com/7-pretty-pieces-from-the-new-elsa-peretti-mesh-collection/)
-- [paloma graffiti](https://jewelry.allwomenstalk.com/7-pretty-pieces-from-the-paloma-picasso-graffiti-collection/)
-- [memorable necklaces](https://jewelry.allwomenstalk.com/memorable-necklaces/)
-- [tiffany gehry necklace](https://jewelry.allwomenstalk.com/7-gorgeous-jewelry-collections-by-frank-gehry-for-tiffany/)
-- [good luck charm ring](https://jewelry.allwomenstalk.com/7-good-luck-charms-by-tiffany/)
 - [tiffanys charm](https://jewelry.allwomenstalk.com/9-beautiful-tiffany-charms/)
+- [good luck charm ring](https://jewelry.allwomenstalk.com/7-good-luck-charms-by-tiffany/)
+- [elsa peretti mesh scarf necklace](https://jewelry.allwomenstalk.com/7-pretty-pieces-from-the-new-elsa-peretti-mesh-collection/)
+- [8 Super-Cute Dinosaur Accessories](https://jewelry.allwomenstalk.com/8-super-cute-dinosaur-accessories/)
 - [mink jewellery](https://jewelry.allwomenstalk.com/7-beautiful-pieces-of-jewelry-by-wendy-mink/)
 - [ティファニー 1837リング ダサい](https://jewelry.allwomenstalk.com/beautiful-pieces-from-the-tiffany-collection/)
+- [memorable necklaces](https://jewelry.allwomenstalk.com/memorable-necklaces/)
 - [heart locks](https://jewelry.allwomenstalk.com/7-gorgeous-pieces-from-the-tiffany-locks-collection/)
-- [7 Unusual Rings from Anthropologie ...](https://jewelry.allwomenstalk.com/7-unusual-rings-from-anthropologie/)
-- [7 Gorgeous Necklaces by Violet Bella ...](https://jewelry.allwomenstalk.com/7-gorgeous-necklaces-by-violet-bella/)
+- [tiffany gehry necklace](https://jewelry.allwomenstalk.com/7-gorgeous-jewelry-collections-by-frank-gehry-for-tiffany/)
+- [paloma graffiti](https://jewelry.allwomenstalk.com/7-pretty-pieces-from-the-paloma-picasso-graffiti-collection/)
+- [7 Unusual Rings from Anthropologie](https://jewelry.allwomenstalk.com/7-unusual-rings-from-anthropologie/)
+- [7 Gorgeous Necklaces by Violet Bella](https://jewelry.allwomenstalk.com/7-gorgeous-necklaces-by-violet-bella/)
 
 ## Site Information
 

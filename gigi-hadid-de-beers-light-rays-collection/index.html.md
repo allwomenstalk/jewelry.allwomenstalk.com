@@ -1,9 +1,9 @@
 ---
 title: "Gigi Hadid's Accessories: How Did They Steal the Show?"
-description: "The Fringe Earrings That Sparkle Like Stars; A Closer Look at the Double Crown Ring; Gigi's Look: A Testament to the Art of Accessorizing"
+description: "Under the dazzling lights of the Met Gala 2025, an evening in New York City where fashion meets artistry, Gigi Hadid once again captured all eyes."
 url: "https://jewelry.allwomenstalk.com/gigi-hadid-de-beers-light-rays-collection/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2025-05-08"
 ---
 
 # Gigi Hadid's Accessories: How Did They Steal the Show?

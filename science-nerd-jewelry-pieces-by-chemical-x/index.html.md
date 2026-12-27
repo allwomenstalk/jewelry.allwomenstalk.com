@@ -1,12 +1,12 @@
 ---
-title: "7 Science-Nerd Jewelry Pieces by Chemical X ..."
-description: "Dinosaur Earring Set; Capacitor Bracelet - Black; Dinosaur Bracelet; 'the Original Vegetarian' Dinosaur Necklace; Hardware Earrings"
+title: "7 Science-Nerd Jewelry Pieces by Chemical X"
+description: "Long before it was cool, I was a nerd, obsessed with collecting rocks and crystals and intent on examining all sorts of plants and animals."
 url: "https://jewelry.allwomenstalk.com/science-nerd-jewelry-pieces-by-chemical-x/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Science\-Nerd Jewelry Pieces by Chemical X ...
+# 7 Science\-Nerd Jewelry Pieces by Chemical X
 
 Long before it was cool, I was a nerd, obsessed with collecting rocks and crystals and intent on examining all sorts of plants and animals. I loved watching the X-Files and subscribed to National Geographic… and not much has changed. Only now, being a nerd is hip, trendy, and totally socially acceptable… yay for me! I can even express my nerdiness with cool jewelry, my favorite pieces by Chemical X. If you’re a science nerd girl, like me, keep reading, sister! Here are some great science-nerd jewelry pieces by Chemical X.
 
@@ -52,17 +52,17 @@ Top Photo Credit: [additionsstyle](https://web.archive.org/web/https://www.flick
 ## Related Posts
 
 - [artificial stone accessory](https://jewelry.allwomenstalk.com/natural-stone-accessories/)
-- [betsey johnson skull jewelry](https://jewelry.allwomenstalk.com/fun-betsey-johnson-necklaces/)
-- [7 Beautiful Floral Jewelry ...](https://jewelry.allwomenstalk.com/beautiful-floral-jewelry/)
-- [tiffany bangle design](https://jewelry.allwomenstalk.com/gorgeous-tiffany-bangles/)
-- [7 Pairs of Colored Earrings ...](https://jewelry.allwomenstalk.com/pairs-of-colored-earrings/)
-- [paris stylo hollywood icon](https://jewelry.allwomenstalk.com/pieces-of-jewelry-you-can-make-on-your-own/)
-- [7 Tips for Choosing an Engagement Ring ...](https://jewelry.allwomenstalk.com/tips-for-choosing-an-engagement-ring/)
+- [7 Pairs of Colored Earrings](https://jewelry.allwomenstalk.com/pairs-of-colored-earrings/)
 - [7 bracelet set](https://jewelry.allwomenstalk.com/bracelet-sets/)
-- [7 Cute Jewelry Pieces by Metal Smitten ...](https://jewelry.allwomenstalk.com/cute-jewelry-pieces-by-metal-smitten/)
+- [betsey johnson skull jewelry](https://jewelry.allwomenstalk.com/fun-betsey-johnson-necklaces/)
+- [tiffany bangle design](https://jewelry.allwomenstalk.com/gorgeous-tiffany-bangles/)
+- [7 Cute Jewelry Pieces by Metal Smitten](https://jewelry.allwomenstalk.com/cute-jewelry-pieces-by-metal-smitten/)
 - [tennis bracelet womens tiffany](https://jewelry.allwomenstalk.com/tiffany-bracelets-i-covet/)
-- [7 Great Necklaces by Monserat De Lucca ...](https://jewelry.allwomenstalk.com/7-great-necklaces-by-monserat-de-lucca/)
-- [7 Sweet Jewelry Pieces by Chocolate & Steel ...](https://jewelry.allwomenstalk.com/7-sweet-jewelry-pieces-by-chocolate-steel/)
+- [7 Beautiful Floral Jewelry](https://jewelry.allwomenstalk.com/beautiful-floral-jewelry/)
+- [paris stylo hollywood icon](https://jewelry.allwomenstalk.com/pieces-of-jewelry-you-can-make-on-your-own/)
+- [7 Tips for Choosing an Engagement Ring](https://jewelry.allwomenstalk.com/tips-for-choosing-an-engagement-ring/)
+- [7 Great Necklaces by Monserat De Lucca](https://jewelry.allwomenstalk.com/7-great-necklaces-by-monserat-de-lucca/)
+- [7 Sweet Jewelry Pieces by Chocolate & Steel](https://jewelry.allwomenstalk.com/7-sweet-jewelry-pieces-by-chocolate-steel/)
 
 ## Site Information
 

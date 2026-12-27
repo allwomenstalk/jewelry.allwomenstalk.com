@@ -1,9 +1,9 @@
 ---
 title: "7 Amazing Indie Jewelry Designers to Check out Now!"
-description: "Buket Birlik; Lively Leaf; Drifted Jewellery; Sonrisa Jewelry; Mirabilio Designs"
+description: "Jewelry is one of my biggest obsessions, and I especially love indie jewelry designers!"
 url: "https://jewelry.allwomenstalk.com/amazing-indie-jewelry-designers-to-check-out-now/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
 # 7 Amazing Indie Jewelry Designers to Check out Now!
@@ -62,12 +62,12 @@ Do you own any pieces from the designers I mentioned? If not, which one inspires
 - [heart shape craft](https://lifestyle.allwomenstalk.com/heart-shaped-things-that-raise-a-smile/)
 - [paris riche blinged brilliant](https://lifestyle.allwomenstalk.com/ways-swarovski-takes-a-thing-to-bling/)
 - [blue nile cocktail rings](https://jewelry.allwomenstalk.com/stunning-cocktail-rings-for-any-party/)
-- [princess j feather collection](https://jewelry.allwomenstalk.com/pieces-of-feather-jewelry-to-add-to-your-collection/)
 - [gear heart necklace](https://jewelry.allwomenstalk.com/shift-your-jewelry-into-gear-with-kinekt-designs-heart-necklace/)
 - [nevertheless butterfly tattoo wallpaper](https://lifestyle.allwomenstalk.com/beautiful-examples-of-butterfly-art/)
 - [sterling silver midi rings](https://jewelry.allwomenstalk.com/majorly-stylish-midi-rings-for-fashionable-fingers/)
-- [7 Beautiful Pieces of Jewelry by Wendy Mink ...](https://jewelry.allwomenstalk.com/7-beautiful-pieces-of-jewelry-by-wendy-mink/)
-- [8 Animal Inspired Pieces of Jewelry ...](https://jewelry.allwomenstalk.com/8-animal-inspired-pieces-of-jewelry/)
+- [princess j feather collection](https://jewelry.allwomenstalk.com/pieces-of-feather-jewelry-to-add-to-your-collection/)
+- [7 Beautiful Pieces of Jewelry by Wendy Mink](https://jewelry.allwomenstalk.com/7-beautiful-pieces-of-jewelry-by-wendy-mink/)
+- [8 Animal Inspired Pieces of Jewelry](https://jewelry.allwomenstalk.com/8-animal-inspired-pieces-of-jewelry/)
 
 ## Site Information
 

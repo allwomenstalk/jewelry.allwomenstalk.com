@@ -1,12 +1,12 @@
 ---
-title: "8 Cute Necklaces by Mark Poulin ..."
-description: "Mark Poulin Tom Kitty Necklace; Mark Poulin Bandit Love Necklace; Mark Poulin Mr. Quadrupus Necklace; Mark Poulin Puppy Love Necklace"
+title: "8 Cute Necklaces by Mark Poulin"
+description: "Lately I’ve had a thing for indie jewelry."
 url: "https://jewelry.allwomenstalk.com/8-cute-necklaces-by-mark-poulin/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 8 Cute Necklaces by Mark Poulin ...
+# 8 Cute Necklaces by Mark Poulin
 
 Lately I’ve had a thing for indie jewelry. I love the idea of supporting an artist, not some mega-corporation… and the jewelry is always high-quality and so distinctive! One of my new fave designers in Mark Poulin. His designs are sweet, streamlined and unique… especially his necklaces! To illustrate my point, and perhaps hook another fan, here are 8 cute necklaces by Mark Poulin.
 
@@ -54,18 +54,18 @@ Aren’t all of these necklaces just adorable? How will you ever pick just one�
 
 ## Related Posts
 
-- [forever 21 headbands](https://hair.allwomenstalk.com/happenin-headbands/)
-- [10 Fab-Looking Bangles ...](https://jewelry.allwomenstalk.com/10-fab-looking-bangles/)
-- [is marc jacobs jewelry real](https://jewelry.allwomenstalk.com/7-hot-marc-jacobs-necklaces/)
-- [peacock hair style](https://hair.allwomenstalk.com/trendy-peacock-hair-accessories/)
-- [7 Gorgeous Necklaces by Violet Bella ...](https://jewelry.allwomenstalk.com/7-gorgeous-necklaces-by-violet-bella/)
-- [7 Chic Cuffs ...](https://jewelry.allwomenstalk.com/7-chic-cuffs/)
+- [8 Eye-Catching Big Rings](https://jewelry.allwomenstalk.com/8-eye-catching-big-rings/)
 - [designer hair accessories](https://hair.allwomenstalk.com/lovely-designer-hair-accessories/)
-- [7 Sweet Little Rings ...](https://jewelry.allwomenstalk.com/7-sweet-little-rings/)
+- [forever 21 headbands](https://hair.allwomenstalk.com/happenin-headbands/)
+- [7 Gorgeous Necklaces by Violet Bella](https://jewelry.allwomenstalk.com/7-gorgeous-necklaces-by-violet-bella/)
 - [peggy skemp](https://jewelry.allwomenstalk.com/7-gorgeous-statement-necklaces-by-peggy-skemp/)
-- [8 Eye-Catching Big Rings ...](https://jewelry.allwomenstalk.com/8-eye-catching-big-rings/)
-- [8 Darling Rings by Mark Poulin ...](https://jewelry.allwomenstalk.com/8-darling-rings-by-mark-poulin/)
-- [7 Gorgeous Necklaces by Susie Ghahremani ...](https://jewelry.allwomenstalk.com/7-gorgeous-necklaces-by-susie-ghahremani/)
+- [is marc jacobs jewelry real](https://jewelry.allwomenstalk.com/7-hot-marc-jacobs-necklaces/)
+- [7 Sweet Little Rings](https://jewelry.allwomenstalk.com/7-sweet-little-rings/)
+- [10 Fab-Looking Bangles](https://jewelry.allwomenstalk.com/10-fab-looking-bangles/)
+- [7 Chic Cuffs](https://jewelry.allwomenstalk.com/7-chic-cuffs/)
+- [peacock hair style](https://hair.allwomenstalk.com/trendy-peacock-hair-accessories/)
+- [8 Darling Rings by Mark Poulin](https://jewelry.allwomenstalk.com/8-darling-rings-by-mark-poulin/)
+- [7 Gorgeous Necklaces by Susie Ghahremani](https://jewelry.allwomenstalk.com/7-gorgeous-necklaces-by-susie-ghahremani/)
 
 ## Site Information
 

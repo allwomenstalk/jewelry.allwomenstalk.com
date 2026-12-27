@@ -1,12 +1,12 @@
 ---
-title: "6 Pieces from the David Yurman Chiclet Collection ..."
-description: "David Yurman Sterling Silver and 18K Gold Small Chiclet Collection Necklace; David Yurman Sterling Silver & 18K Yellow Gold Mosaic Ring"
+title: "6 Pieces from the David Yurman Chiclet Collection"
+description: "I love the distinctive look of David Yurman jewelry, especially his Chiclets collection, named for its resemblance to the iconic bubble-gum."
 url: "https://jewelry.allwomenstalk.com/6-pieces-from-the-david-yurman-chiclet-collection/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 6 Pieces from the David Yurman Chiclet Collection ...
+# 6 Pieces from the David Yurman Chiclet Collection
 
 I love the distinctive look of David Yurman jewelry, especially his Chiclets collection, named for its resemblance to the iconic bubble-gum. The entire collection is irreverent and fun, but still simple and elegant - what a combination! Here are 6 pieces from the David Yurman Chiclets Collection. Enjoy!
 
@@ -56,18 +56,18 @@ Aren’t all of these pieces beautiful? They’re so pretty, ideal for wearing a
 
 ## Related Posts
 
-- [8 Gorgeous Layering Necklaces ...](https://jewelry.allwomenstalk.com/gorgeous-layering-necklaces/)
-- [7 Must-Have Leather Jewelry ...](https://jewelry.allwomenstalk.com/must-have-leather-jewelry/)
-- [filegrei jeweleru](https://jewelry.allwomenstalk.com/gorgeous-filigree-jewelry/)
-- [7 Choker Necklaces ...](https://jewelry.allwomenstalk.com/choker-necklaces/)
+- [7 Must-Have Leather Jewelry](https://jewelry.allwomenstalk.com/must-have-leather-jewelry/)
 - [clip fastening earrings](https://jewelry.allwomenstalk.com/striking-clip-on-earrings/)
 - [juicy rings](https://jewelry.allwomenstalk.com/cute-juicy-couture-blings/)
 - [tiffany nurse necklace](https://jewelry.allwomenstalk.com/gifts-for-grads-from-tiffany/)
 - [stylised skull](https://jewelry.allwomenstalk.com/skull-detailed-jewellery/)
 - [rings with crystals](https://jewelry.allwomenstalk.com/raw-crystal-rings/)
+- [filegrei jeweleru](https://jewelry.allwomenstalk.com/gorgeous-filigree-jewelry/)
 - [kate spade engagement rings](https://jewelry.allwomenstalk.com/gorgeous-glittery-kate-spade-rings/)
-- [6 Stylish Metallic DKNY Sandals ...](https://shoes.allwomenstalk.com/stylish-metallic-dkny-sandals/)
-- [7 Gorgeous Chandelier Earrings ...](https://jewelry.allwomenstalk.com/7-gorgeous-chandelier-earrings/)
+- [8 Gorgeous Layering Necklaces](https://jewelry.allwomenstalk.com/gorgeous-layering-necklaces/)
+- [7 Choker Necklaces](https://jewelry.allwomenstalk.com/choker-necklaces/)
+- [6 Stylish Metallic DKNY Sandals](https://shoes.allwomenstalk.com/stylish-metallic-dkny-sandals/)
+- [7 Gorgeous Chandelier Earrings](https://jewelry.allwomenstalk.com/7-gorgeous-chandelier-earrings/)
 
 ## Site Information
 

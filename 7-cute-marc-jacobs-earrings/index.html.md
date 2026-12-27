@@ -1,12 +1,12 @@
 ---
-title: "7 Cute Marc Jacobs Earrings ..."
-description: "Marc by Marc Jacobs Miss Marc Earrings; Marc by Marc Jacobs Script Signature Earrings; Marc by Marc Jacobs Marc Logo Disc Stud Earrings"
+title: "7 Cute Marc Jacobs Earrings"
+description: "By now you probably know I have a thing for Marc Jacobs jewelry and accessories, but can you blame me?"
 url: "https://jewelry.allwomenstalk.com/7-cute-marc-jacobs-earrings/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Cute Marc Jacobs Earrings ...
+# 7 Cute Marc Jacobs Earrings
 
 By now you probably know I have a thing for Marc Jacobs jewelry and accessories, but can you blame me? His designs are fun, fresh, and colorful, and they work so well with my wardrobe! I especially love his earrings, which range from dainty to daring, and coordinate with his necklaces (which, by the way, I also adore). Here are 7 cute Marc Jacobs earrings…
 
@@ -64,17 +64,17 @@ These are only a handful of the earrings designed by Marc Jacobs, and I want the
 ## Related Posts
 
 - [best tiffany bracelet](https://jewelry.allwomenstalk.com/tiffany-necklaces-to-wear-every-day/)
-- [tiffany's anniversary ring](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-celebration-rings/)
-- [pretty promise ring](https://jewelry.allwomenstalk.com/7-pretty-promise-rings/)
-- [8 Hot Hoop Earrings ...](https://jewelry.allwomenstalk.com/8-hot-hoop-earrings/)
-- [gorgeous chandelier](https://jewelry.allwomenstalk.com/7-gorgeous-chandelier-earrings/)
 - [topshop headband](https://hair.allwomenstalk.com/7-on-trend-headbands/)
-- [david yurman moon necklace](https://jewelry.allwomenstalk.com/6-pieces-from-the-david-yurman-chiclet-collection/)
 - [heirloom sapphire engagement rings](https://jewelry.allwomenstalk.com/7-beautiful-sapphire-engagement-rings/)
+- [pretty promise ring](https://jewelry.allwomenstalk.com/7-pretty-promise-rings/)
+- [tiffany's anniversary ring](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-celebration-rings/)
 - [big name jewelry brands](https://jewelry.allwomenstalk.com/top-7-jewelry-brands/)
-- [7 Stunning Chandelier Earrings ...](https://jewelry.allwomenstalk.com/stunning-chandelier-earrings/)
-- [7 Adorable Clothes from Little Marc Jacobs ...](https://parenting.allwomenstalk.com/7-adorable-clothes-from-little-marc-jacobs/)
-- [8 Cool Marc Jacobs Watches ...](https://jewelry.allwomenstalk.com/8-cool-marc-jacobs-watches/)
+- [7 Stunning Chandelier Earrings](https://jewelry.allwomenstalk.com/stunning-chandelier-earrings/)
+- [gorgeous chandelier](https://jewelry.allwomenstalk.com/7-gorgeous-chandelier-earrings/)
+- [8 Hot Hoop Earrings](https://jewelry.allwomenstalk.com/8-hot-hoop-earrings/)
+- [david yurman moon necklace](https://jewelry.allwomenstalk.com/6-pieces-from-the-david-yurman-chiclet-collection/)
+- [7 Adorable Clothes from Little Marc Jacobs](https://parenting.allwomenstalk.com/7-adorable-clothes-from-little-marc-jacobs/)
+- [8 Cool Marc Jacobs Watches](https://jewelry.allwomenstalk.com/8-cool-marc-jacobs-watches/)
 
 ## Site Information
 

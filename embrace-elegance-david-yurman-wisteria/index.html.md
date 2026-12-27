@@ -1,9 +1,9 @@
 ---
 title: "Embrace Elegance with David Yurman's Wisteria Collection"
-description: "When it comes to adding a touch of glam to our outfits, jewelry can truly transform a look. One collection that has caught my eye recently is the Wisteria®…"
+description: "When it comes to adding a touch of glam to our outfits, jewelry can truly transform a look."
 url: "https://jewelry.allwomenstalk.com/embrace-elegance-david-yurman-wisteria/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2025-03-16"
 ---
 
 # Embrace Elegance with David Yurman's Wisteria Collection

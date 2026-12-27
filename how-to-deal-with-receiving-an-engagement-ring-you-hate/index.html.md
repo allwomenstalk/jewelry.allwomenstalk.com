@@ -1,12 +1,12 @@
 ---
-title: "How to Deal with Receiving an Engagement Ring You Hate ..."
-description: "Don’t Panic!; Try to See It from His Perspective; Ponder It for a Few Days; Decide Exactly What You Don’t like about It; Drop Hints Beforehand"
+title: "How to Deal with Receiving an Engagement Ring You Hate"
+description: "It’s one of the best days of your life. Your boyfriend has just presented you with a special little box."
 url: "https://jewelry.allwomenstalk.com/how-to-deal-with-receiving-an-engagement-ring-you-hate/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2015-05-17"
 ---
 
-# How to Deal with Receiving an Engagement Ring You Hate ...
+# How to Deal with Receiving an Engagement Ring You Hate
 
 It’s one of the best days of your life. Your boyfriend has just presented you with a special little box. Your joy is soaring as you pop the lid only to be confronted with a ring that makes your heart sink. What on earth do you do when presented with an engagement ring you hate?
 
@@ -44,18 +44,18 @@ Did you love your ring or did you have to grow to love it?
 
 ## Related Posts
 
-- [why do i cry in confrontations](https://inspiration.allwomenstalk.com/how-to-handle-confrontation-without-crying/)
-- [how can i get rid of jealousy](https://love.allwomenstalk.com/these-tricks-will-get-rid-of-your-jealousy/)
-- [how to handle having less money than your friends](https://money.allwomenstalk.com/how-to-handle-being-the-poor-one-in-your-friend-group/)
-- [how to stop gossip about you](https://lifestyle.allwomenstalk.com/when-people-gossip-about-you-do-these-things/)
-- [love 911 drama queen](https://inspiration.allwomenstalk.com/ways-to-get-over-your-drama-queen-tendencies-for-good/)
-- [cattiness at work](https://lifestyle.allwomenstalk.com/meow-hiss-how-to-deal-with-catty-women-at-work/)
-- [my immature lover drama](https://lifestyle.allwomenstalk.com/how-to-deal-with-immature-friends-for-drama-free-relationships/)
-- [is it normal to have a crush on your professor](https://teen.allwomenstalk.com/how-to-handle-an-embarrassing-crush-on-a-teacher/)
 - [what to say to a lady](https://lifestyle.allwomenstalk.com/heres-how-to-say-no-like-a-lady/)
 - [ignore negative people](https://inspiration.allwomenstalk.com/tips-for-ignoring-the-negative-people-in-your-life/)
-- [8 Things People Hate about Weddings ...](https://wedding.allwomenstalk.com/8-things-people-hate-about-weddings/)
-- [8 Ways to Handle Pre-Wedding Jitters ...](https://wedding.allwomenstalk.com/8-ways-to-handle-pre-wedding-jitters/)
+- [cattiness at work](https://lifestyle.allwomenstalk.com/meow-hiss-how-to-deal-with-catty-women-at-work/)
+- [how to stop gossip about you](https://lifestyle.allwomenstalk.com/when-people-gossip-about-you-do-these-things/)
+- [how to handle having less money than your friends](https://money.allwomenstalk.com/how-to-handle-being-the-poor-one-in-your-friend-group/)
+- [how can i get rid of jealousy](https://love.allwomenstalk.com/these-tricks-will-get-rid-of-your-jealousy/)
+- [is it normal to have a crush on your professor](https://teen.allwomenstalk.com/how-to-handle-an-embarrassing-crush-on-a-teacher/)
+- [my immature lover drama](https://lifestyle.allwomenstalk.com/how-to-deal-with-immature-friends-for-drama-free-relationships/)
+- [why do i cry in confrontations](https://inspiration.allwomenstalk.com/how-to-handle-confrontation-without-crying/)
+- [love 911 drama queen](https://inspiration.allwomenstalk.com/ways-to-get-over-your-drama-queen-tendencies-for-good/)
+- [8 Things People Hate about Weddings](https://wedding.allwomenstalk.com/8-things-people-hate-about-weddings/)
+- [8 Ways to Handle Pre-Wedding Jitters](https://wedding.allwomenstalk.com/8-ways-to-handle-pre-wedding-jitters/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Cute Jewelry Pieces by Metal Smitten ..."
-description: "<3 Heart Charm Bracelet; <3 Heart Ring; <3 Heart Dangle Earrings; <3 Heart Stud Earrings; <3 Heart Necklace"
+title: "7 Cute Jewelry Pieces by Metal Smitten"
+description: "Years ago, I had to prove to my daughter just how old I was by asking her to explain what, exactly, “less than three” meant."
 url: "https://jewelry.allwomenstalk.com/cute-jewelry-pieces-by-metal-smitten/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Cute Jewelry Pieces by Metal Smitten ...
+# 7 Cute Jewelry Pieces by Metal Smitten
 
 Years ago, I had to prove to my daughter just how old I was by asking her to explain what, exactly, “less than three” meant. She rolled her eyes and told me to tilt my head to the right… it’s a heart! Now I love the symbol, and use it all the time… so I was tickled the first time I saw the “less than three” jewelry by Metal Smitten, one of my favorite indie jewelry-makers. If you’re with me, and infatuated with this texty symbol of love, keep reading! Here are 7 cute jewelry pieces by Metal Smitten, most with that darling, sweet sentiment.
 
@@ -52,18 +52,18 @@ Now that you’ve seen these cute jewelry pieces by Metal Smitten, you’re sure
 
 ## Related Posts
 
-- [tiffany pearl heart necklace](https://jewelry.allwomenstalk.com/pretty-pearl-necklaces/)
-- [7 Tips for Choosing an Engagement Ring ...](https://jewelry.allwomenstalk.com/tips-for-choosing-an-engagement-ring/)
-- [unusual bracelet](https://jewelry.allwomenstalk.com/unusual-bracelets/)
-- [7 Beautiful Floral Jewelry ...](https://jewelry.allwomenstalk.com/beautiful-floral-jewelry/)
-- [paris stylo hollywood icon](https://jewelry.allwomenstalk.com/pieces-of-jewelry-you-can-make-on-your-own/)
-- [8 Exotic Blue Rings ...](https://jewelry.allwomenstalk.com/exotic-blue-rings/)
-- [9 Perfect Designer Stud Earrings ...](https://jewelry.allwomenstalk.com/perfect-designer-stud-earrings/)
 - [tennis bracelet womens tiffany](https://jewelry.allwomenstalk.com/tiffany-bracelets-i-covet/)
+- [7 Beautiful Floral Jewelry](https://jewelry.allwomenstalk.com/beautiful-floral-jewelry/)
+- [paris stylo hollywood icon](https://jewelry.allwomenstalk.com/pieces-of-jewelry-you-can-make-on-your-own/)
+- [7 Tips for Choosing an Engagement Ring](https://jewelry.allwomenstalk.com/tips-for-choosing-an-engagement-ring/)
 - [hoop earrings with feathers](https://jewelry.allwomenstalk.com/stunning-hoop-earrings/)
+- [tiffany pearl heart necklace](https://jewelry.allwomenstalk.com/pretty-pearl-necklaces/)
+- [unusual bracelet](https://jewelry.allwomenstalk.com/unusual-bracelets/)
+- [9 Perfect Designer Stud Earrings](https://jewelry.allwomenstalk.com/perfect-designer-stud-earrings/)
+- [8 Exotic Blue Rings](https://jewelry.allwomenstalk.com/exotic-blue-rings/)
 - [color le stylo shadow avant azure](https://jewelry.allwomenstalk.com/posh-vintage-designer-jewels/)
-- [8 Animal Inspired Pieces of Jewelry ...](https://jewelry.allwomenstalk.com/8-animal-inspired-pieces-of-jewelry/)
-- [7 Sweet Jewelry Pieces by Chocolate & Steel ...](https://jewelry.allwomenstalk.com/7-sweet-jewelry-pieces-by-chocolate-steel/)
+- [8 Animal Inspired Pieces of Jewelry](https://jewelry.allwomenstalk.com/8-animal-inspired-pieces-of-jewelry/)
+- [7 Sweet Jewelry Pieces by Chocolate & Steel](https://jewelry.allwomenstalk.com/7-sweet-jewelry-pieces-by-chocolate-steel/)
 
 ## Site Information
 

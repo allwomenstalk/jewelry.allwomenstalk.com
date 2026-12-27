@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Pieces from the Tiffany Locks Collection ..."
-description: "Tiffany Locks Heart Lock Pendant; Tiffany Locks Arc Lock Bracelet; Tiffany Locks Vintage Lock Pendant; Tiffany Locks Emblem Lock"
+title: "7 Gorgeous Pieces from the Tiffany Locks Collection"
+description: "If you adore the Tiffany Locks collection as much as I do, you may be wondering how to choose which one to add to your collection next."
 url: "https://jewelry.allwomenstalk.com/7-gorgeous-pieces-from-the-tiffany-locks-collection/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2024-03-03"
 ---
 
-# 7 Gorgeous Pieces from the Tiffany Locks Collection ...
+# 7 Gorgeous Pieces from the Tiffany Locks Collection
 
 If you adore the Tiffany Locks collection as much as I do, you may be wondering how to choose which one to add to your collection next. There are so many to choose from, and they’re all beautiful! I’ve made a list, and checked it twice (more than twice, actually), and here are 7 gorgeous pieces from the Tiffany Locks collection. If you’re looking to add one, start here!
 
@@ -49,18 +49,18 @@ These are just a few of the - literally - dozens of gorgeous pieces in the Tiffa
 
 ## Related Posts
 
+- [tiffany gehry necklace](https://jewelry.allwomenstalk.com/7-gorgeous-jewelry-collections-by-frank-gehry-for-tiffany/)
+- [paloma graffiti](https://jewelry.allwomenstalk.com/7-pretty-pieces-from-the-paloma-picasso-graffiti-collection/)
 - [pretty barrettes for adults](https://hair.allwomenstalk.com/7-beautiful-barrettes/)
 - [lucca scooter](https://jewelry.allwomenstalk.com/7-great-necklaces-by-monserat-de-lucca/)
-- [8 Amazing Bangles ...](https://jewelry.allwomenstalk.com/8-amazing-bangles/)
-- [tiffany gehry necklace](https://jewelry.allwomenstalk.com/7-gorgeous-jewelry-collections-by-frank-gehry-for-tiffany/)
-- [mark poulin jewelry](https://jewelry.allwomenstalk.com/8-darling-rings-by-mark-poulin/)
-- [8 Cute Rings for Spring ...](https://jewelry.allwomenstalk.com/8-cute-rings-for-spring/)
-- [paloma graffiti](https://jewelry.allwomenstalk.com/7-pretty-pieces-from-the-paloma-picasso-graffiti-collection/)
-- [7 Beautiful Hand Stamped Jewelry Pieces ...](https://jewelry.allwomenstalk.com/7-beautiful-hand-stamped-jewelry-pieces/)
-- [tiffany crown key](https://jewelry.allwomenstalk.com/7-beautiful-tiffany-key-pendants/)
+- [8 Cute Rings for Spring](https://jewelry.allwomenstalk.com/8-cute-rings-for-spring/)
 - [loveajewelry](https://jewelry.allwomenstalk.com/8-ways-to-store-your-jewellery/)
-- [8 Gorgeous Tiffany Handbags ...](https://bags.allwomenstalk.com/8-gorgeous-tiffany-handbags/)
-- [8 Gorgeous Tiffany Key Rings ...](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-key-rings/)
+- [8 Amazing Bangles](https://jewelry.allwomenstalk.com/8-amazing-bangles/)
+- [tiffany crown key](https://jewelry.allwomenstalk.com/7-beautiful-tiffany-key-pendants/)
+- [mark poulin jewelry](https://jewelry.allwomenstalk.com/8-darling-rings-by-mark-poulin/)
+- [7 Beautiful Hand Stamped Jewelry Pieces](https://jewelry.allwomenstalk.com/7-beautiful-hand-stamped-jewelry-pieces/)
+- [8 Gorgeous Tiffany Handbags](https://bags.allwomenstalk.com/8-gorgeous-tiffany-handbags/)
+- [8 Gorgeous Tiffany Key Rings](https://jewelry.allwomenstalk.com/8-gorgeous-tiffany-key-rings/)
 
 ## Site Information
 

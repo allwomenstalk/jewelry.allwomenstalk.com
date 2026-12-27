@@ -1,12 +1,12 @@
 ---
-title: "7 Period Drama Jewelry Pieces You Can Own Today ..."
-description: "Anne Boleyn’s B Necklace; Heart of the Ocean Necklace; Young Victoria Necklace; Downton Abbey Inspired Pearls; A Reign Inspired Bracelet"
+title: "7 Period Drama Jewelry Pieces You Can Own Today"
+description: "Do you ever look at period drama jewelry pieces and think, “Wow, I wish I lived back then so I could wear that!” Me too!"
 url: "https://jewelry.allwomenstalk.com/period-drama-jewelry-pieces-you-can-own-today/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2024-01-08"
 ---
 
-# 7 Period Drama Jewelry Pieces You Can Own Today ...
+# 7 Period Drama Jewelry Pieces You Can Own Today
 
 Do you ever look at period drama jewelry pieces and think, “Wow, I wish I lived back then so I could wear that!” Me too! One day I realised, you don’t really have to try and invent a time machine so you can go back to the 16th century and start rocking a pearl necklace with a “B” at the end. Not at all. In fact, you can go right ahead and start copying those period drama jewelry pieces now, because there’s nothing wrong with standing out!
 
@@ -56,18 +56,18 @@ There is rarely anything delicate about period drama jewelry pieces. But isn’t
 
 ## Related Posts
 
-- [bridesmaid necklace gifts](https://jewelry.allwomenstalk.com/bridesmaid-jewelry-gifts-to-give-at-your-bridal-shower/)
 - [rainbow coours](https://lifestyle.allwomenstalk.com/colors-of-the-rainbow-and-what-they-symbolize/)
-- [jewelry chunks](https://jewelry.allwomenstalk.com/designer-jewelry-pieces-that-are-too-beautiful-to-ignore/)
-- [paris riche stylo pearl](https://jewelry.allwomenstalk.com/red-carpet-jewelry-pieces-you-should-mimic-to-look-glamorous/)
-- [pandora mother's day bracelet](https://jewelry.allwomenstalk.com/beautiful-pandora-bracelets-you-should-buy-for-mothers-day/)
 - [online jewelry boutiques](https://jewelry.allwomenstalk.com/best-online-jewellery-boutiques-for-amazing-finds/)
-- [inexpensive diamond jewelry](https://jewelry.allwomenstalk.com/lovely-affordable-and-simple-diamond-rings/)
-- [turn of the century jewelry](https://jewelry.allwomenstalk.com/ways-jewelry-changed-during-the-20th-century/)
+- [paris riche stylo pearl](https://jewelry.allwomenstalk.com/red-carpet-jewelry-pieces-you-should-mimic-to-look-glamorous/)
+- [jewelry chunks](https://jewelry.allwomenstalk.com/designer-jewelry-pieces-that-are-too-beautiful-to-ignore/)
+- [pandora mother's day bracelet](https://jewelry.allwomenstalk.com/beautiful-pandora-bracelets-you-should-buy-for-mothers-day/)
+- [bridesmaid necklace gifts](https://jewelry.allwomenstalk.com/bridesmaid-jewelry-gifts-to-give-at-your-bridal-shower/)
 - [types of necklaces for dresses](https://jewelry.allwomenstalk.com/types-of-necklaces-and-how-you-can-wear-them/)
+- [inexpensive diamond jewelry](https://jewelry.allwomenstalk.com/lovely-affordable-and-simple-diamond-rings/)
 - [inspired by you jewellery](https://jewelry.allwomenstalk.com/insect-inspired-pieces-of-jewellery-that-wont-creep-you-out/)
-- [7 Sweet Jewelry Pieces by Chocolate & Steel ...](https://jewelry.allwomenstalk.com/7-sweet-jewelry-pieces-by-chocolate-steel/)
-- [7 Beautiful Floral Jewelry ...](https://jewelry.allwomenstalk.com/beautiful-floral-jewelry/)
+- [turn of the century jewelry](https://jewelry.allwomenstalk.com/ways-jewelry-changed-during-the-20th-century/)
+- [7 Sweet Jewelry Pieces by Chocolate & Steel](https://jewelry.allwomenstalk.com/7-sweet-jewelry-pieces-by-chocolate-steel/)
+- [7 Beautiful Floral Jewelry](https://jewelry.allwomenstalk.com/beautiful-floral-jewelry/)
 
 ## Site Information
 

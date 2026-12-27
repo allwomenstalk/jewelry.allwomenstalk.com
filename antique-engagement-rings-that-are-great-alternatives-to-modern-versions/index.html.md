@@ -1,12 +1,12 @@
 ---
-title: "7 Antique Engagement Rings That Are Great Alternatives to Modern Versions ..."
-description: "Simple Gold Bands; Renaissance Promise Ring; Posy Ring; Victorian Diamond Rings; Edwardian Art Deco"
+title: "7 Antique Engagement Rings That Are Great Alternatives to Modern Versions"
+description: "Antique engagement rings are often charming and never boring. Sometimes it is nice to have something a little different when you are getting married."
 url: "https://jewelry.allwomenstalk.com/antique-engagement-rings-that-are-great-alternatives-to-modern-versions/"
 category: "jewelry"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Antique Engagement Rings That Are Great Alternatives to Modern Versions ...
+# 7 Antique Engagement Rings That Are Great Alternatives to Modern Versions
 
 Antique engagement rings are often charming and never boring. Sometimes it is nice to have something a little different when you are getting married. Even if the antique engagement rings you buy are just imitations of historical trends, they still look beautiful. Engagement rings have stretched right back to the ancients, so let’s steal some of their ideas for your big announcement!
 
@@ -62,18 +62,18 @@ If you own an antique engagement ring, your wedding finger will stand out from e
 
 ## Related Posts
 
-- [woman wearing jewelry](https://jewelry.allwomenstalk.com/interesting-things-your-jewelry-says-about-you/)
-- [julie vos earrings](https://jewelry.allwomenstalk.com/must-have-jewelry-pieces-for-your-wardrobe/)
-- [rainbow coours](https://lifestyle.allwomenstalk.com/colors-of-the-rainbow-and-what-they-symbolize/)
-- [bridesmaid necklace gifts](https://jewelry.allwomenstalk.com/bridesmaid-jewelry-gifts-to-give-at-your-bridal-shower/)
-- [jewelry chunks](https://jewelry.allwomenstalk.com/designer-jewelry-pieces-that-are-too-beautiful-to-ignore/)
-- [classic drama](https://jewelry.allwomenstalk.com/period-drama-jewelry-pieces-you-can-own-today/)
 - [hair part jewelry](https://jewelry.allwomenstalk.com/everyday-hair-jewelry-pieces-you-should-try/)
+- [julie vos earrings](https://jewelry.allwomenstalk.com/must-have-jewelry-pieces-for-your-wardrobe/)
+- [woman wearing jewelry](https://jewelry.allwomenstalk.com/interesting-things-your-jewelry-says-about-you/)
+- [classic drama](https://jewelry.allwomenstalk.com/period-drama-jewelry-pieces-you-can-own-today/)
+- [rainbow coours](https://lifestyle.allwomenstalk.com/colors-of-the-rainbow-and-what-they-symbolize/)
 - [online jewelry boutiques](https://jewelry.allwomenstalk.com/best-online-jewellery-boutiques-for-amazing-finds/)
-- [pandora mother's day bracelet](https://jewelry.allwomenstalk.com/beautiful-pandora-bracelets-you-should-buy-for-mothers-day/)
 - [paris riche stylo pearl](https://jewelry.allwomenstalk.com/red-carpet-jewelry-pieces-you-should-mimic-to-look-glamorous/)
-- [5 Unique Wedding Band Sets ...](https://wedding.allwomenstalk.com/5-unique-wedding-band-sets/)
-- [7 Fabulously Stunning and Unique Engagement Rings ...](https://wedding.allwomenstalk.com/fabulously-stunning-and-unique-engagement-rings/)
+- [jewelry chunks](https://jewelry.allwomenstalk.com/designer-jewelry-pieces-that-are-too-beautiful-to-ignore/)
+- [pandora mother's day bracelet](https://jewelry.allwomenstalk.com/beautiful-pandora-bracelets-you-should-buy-for-mothers-day/)
+- [bridesmaid necklace gifts](https://jewelry.allwomenstalk.com/bridesmaid-jewelry-gifts-to-give-at-your-bridal-shower/)
+- [5 Unique Wedding Band Sets](https://wedding.allwomenstalk.com/5-unique-wedding-band-sets/)
+- [7 Fabulously Stunning and Unique Engagement Rings](https://wedding.allwomenstalk.com/fabulously-stunning-and-unique-engagement-rings/)
 
 ## Site Information
 
